@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dygames.github.io/sitemap.xml

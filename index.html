@@ -3,16 +3,149 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="김도엽 · Android, 모바일 네이티브, 게임 개발">
-<title>Articles · DYGames</title>
-
+<title>김도엽 · Android 개발자 이력</title>
+<meta name="description" content="SDK와 네이티브 계층을 다루는 Android 개발자 김도엽의 이력. 당근 Feature Flag SDK, ZETIC.ai 온디바이스 AI 추론 라이브러리, RoomPager 오픈소스.">
+<meta name="author" content="김도엽">
+<meta name="theme-color" content="#f6f4ee">
+<link rel="canonical" href="https://dygames.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="김도엽 · Android 개발자">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="김도엽 · Android 개발자">
+<meta property="og:description" content="SDK와 네이티브 계층을 다루는 Android 개발자 김도엽의 이력, 프로젝트, 글.">
+<meta property="og:url" content="https://dygames.github.io/">
+<meta property="og:image" content="https://dygames.github.io/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "김도엽", "alternateName": "Doyeop Kim", "url": "https://dygames.github.io/", "jobTitle": "Android Developer", "sameAs": ["https://github.com/DYGames"], "knowsAbout": ["Android", "Kotlin", "Jetpack Compose", "SDK", "JNI", "C++", "On-device AI"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "국민대학교"}]}</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="css/style.css">
-<script defer src="js/index.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
-<header class="site-header"><div class="header-inner"><a class="brand" href="about.html">DYGames</a><nav aria-label="주 메뉴"><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="index.html" aria-current="page">Articles</a></nav></div></header>
-<main id="main" class="container"><div class="page-intro"><h1>Articles</h1></div><section aria-label="글 목록"><div class="article-tools"><div class="filter-list" role="group" aria-label="주제 필터"><button type="button" data-category="전체" aria-pressed="true">전체</button><button type="button" data-category="Kotlin" aria-pressed="false">Kotlin</button><button type="button" data-category="Android" aria-pressed="false">Android</button><button type="button" data-category="설계·테스트" aria-pressed="false">설계·테스트</button></div><label class="search"><span class="sr-only">글 검색</span><input id="article-search" type="search" placeholder="글 제목, 키워드 검색" autocomplete="off"><span aria-hidden="true">⌕</span></label></div><div class="list-heading"><h2>모든 글</h2><p id="article-count" role="status" aria-live="polite"></p></div><ul id="article-list" class="article-list"></ul><p id="article-status" class="empty-state" role="status">글을 불러오는 중입니다.</p><noscript><p>글 목록을 보려면 JavaScript를 활성화해 주세요. <a href="articles/articles.json">전체 글 목록 원문</a></p></noscript></section></main>
-<footer class="site-footer container"><span>김도엽 · DYGames</span><div><a href="https://github.com/DYGames">GitHub ↗</a><a href="mailto:dygames34@gmail.com">Email ↗</a></div></footer>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="index.html">김도엽</a>
+<nav aria-label="주 메뉴">
+<a href="index.html" aria-current="page">이력</a>
+<a href="portfolio.html">프로젝트</a>
+<a href="articles.html">글</a>
+</nav>
+</div>
+</header>
+<main id="main" class="container">
+<section class="about-hero">
+<div>
+<h1>김도엽</h1>
+<p class="lead">SDK와 네이티브 계층을 다루는 Android 개발자</p>
+<p class="bio">당근에서 Feature Flag SDK의 초기화 경합을 단독으로 해결해 Exposure 정상 응답률을 평균 80%에서 99%로 올렸고, 설정 화면을 Jetpack Compose로 개편했습니다. 그 전에는 ZETIC.ai에서 C++ 온디바이스 AI 추론 라이브러리를 JNI·Swift로 Android·iOS SDK에 연결했습니다.</p>
+<p class="bio">앱 화면부터 그 아래의 SDK, JNI와 C++까지 내려가며 문제를 찾는 일을 좋아합니다. 2015년 게임 개발로 프로그래밍을 시작해 직접 만든 DirectX 2D 엔진으로 전국기능경기대회 동메달을 받았습니다.</p>
+</div>
+<dl class="glance">
+<div><dt>주력</dt><dd>Android · Kotlin · Compose</dd></div>
+<div><dt>네이티브</dt><dd>C++ · JNI · Swift · CMake</dd></div>
+<div><dt>경력</dt><dd>ZETIC.ai 정규직 1년 6개월 · 당근 인턴 3개월</dd></div>
+<div><dt>희망</dt><dd>Android SDK·플랫폼 · Android 앱</dd></div>
+<div class="glance-contact"><dt>연락</dt><dd><a href="mailto:dygames34@gmail.com">dygames34@gmail.com</a><br><a href="https://github.com/DYGames">github.com/DYGames</a></dd></div>
+</dl>
+</section>
+<section class="split-section"><h2>경력</h2><div class="timeline">
+<article><p class="meta">2026.01 — 2026.04</p><h3>당근 <span>모바일실 Android 팀 · Android Developer Intern</span></h3><ul class="experience-list">
+<li><strong>Feature Flag SDK 내재화를 단독으로 맡아 Exposure 정상 응답률을 평균 80%에서 99%로 올리고, 당근 앱 전체 사용자에게 배포했습니다.</strong> A/B 테스트에서 SDK 초기화 완료 콜백과 플래그 조회 스레드 사이에 Race Condition이 있어 잘못된 값이 반환됐고, 초기화에 실패하면 지수 백오프 재시도 때문에 대기 시간이 지나치게 길어지는 문제가 있었습니다.</li>
+<li>오픈소스 Unleash Android SDK를 포크해 내재화하면서 초기화 전 요청 처리와 재시도 로직을 고치고, 이후 유지보수가 쉽도록 Repository·EventDispatcher로 책임을 나눈 레이어드 구조로 리팩터링했습니다. 기존 SDK가 저장한 데이터는 자동으로 마이그레이션하고, 특정 사용자에게 플래그 값을 강제로 지정하는 기능을 추가했습니다.</li>
+<li>설정 화면 개편의 TechSpec을 써서 팀 리뷰를 받고 두 단계로 나눠 모두 출시했습니다. Material 3 기반 디자인 시스템으로 10개가 넘는 하위 메뉴와 Radio 컴포넌트를 Jetpack Compose로 만들었고, A/B 테스트로 배포 비율을 단계적으로 올리며 오류율을 확인한 뒤 전체 롤아웃했습니다. 설정 항목 정의는 Kotlin DSL로 바꿨습니다.</li>
+<li>일본 서비스 홈 화면의 버튼을 옮기는 작업에서, 2개 모듈에 중복돼 있던 로직을 공통으로 추출해 다른 화면에서도 다시 쓸 수 있게 했습니다.</li>
+<li>온디바이스 AI로 QR 코드 인식률을 개선하는 프로젝트에서 CNN·SR 모델을 조합한 AI 파이프라인을 설계하고, JNI 구간의 경합과 메모리 누수를 해소했습니다.</li>
+</ul><p class="stack">Kotlin · Coroutines·Flow · Jetpack Compose · Hilt · Retrofit · Multi-Module · JNI · A/B Test</p><a class="experience-link" href="portfolio.html#project-karrot-sdk">프로젝트 상세</a></article>
+<article><p class="meta">2024.06 — 2025.12</p><h3>ZETIC.ai <span>Software Engineer · 정규직</span></h3><ul class="experience-list">
+<li>4명 규모 온디바이스 AI 스타트업의 초기 개발자로, 처음에는 대표와 둘이서 모든 제품을 개발했습니다. 그중 Android·iOS SDK와 데모 앱 등 모바일 쪽을 가장 깊게 맡았습니다.</li>
+<li><strong>C++ 추론 라이브러리를 JNI·Swift 인터페이스로 감싸 Android·iOS SDK로 만들었습니다.</strong> ONNX Runtime, Qualcomm QNN, TFLite, Apple Core ML, llama.cpp 5개 런타임을 Gradle·CMake로 빌드해 연결했고, 넘겨받은 초기 구조를 유지보수하며 계층과 책임을 나눠 확장했습니다. GC가 관리하는 객체와 네이티브 객체의 수명을 맞추고 누수를 관리했습니다.</li>
+<li>모델 파일은 Play Asset Delivery로, 런타임은 Play Feature Delivery로 나눠 기기의 SoC에 맞는 라이브러리만 받도록 서빙했습니다. SDK를 쓰는 앱이 이 구성을 직접 하지 않도록 자동으로 설정하는 Gradle Plugin을 만들었고, GitHub Actions로 빌드와 테스트를 자동화했습니다.</li>
+<li><strong>기기 한 대에서 adb로 수동 측정하던 추론 성능 벤치마크를 AWS Device Farm의 Android·iOS 기기 약 100대로 자동화했습니다.</strong> 추론 시간과 SNR을 기기·런타임·칩 종류별 보고서로 만들어, 기기마다 쓸 런타임을 고르는 근거로 썼습니다.</li>
+<li>YOLOv8 실시간 카메라 객체 탐지 데모에서 카메라 프레임이 JVM 힙에서 네이티브 힙으로 복사되고 여러 라이브러리를 거치며 메모리가 낭비되는 문제를 찾았습니다. Direct ByteBuffer로 한 번 할당한 버퍼를 추론부터 시각화까지 함께 쓰게 하고 네이티브 메모리 풀을 구현해, 프레임마다 생기던 중복 할당과 복사를 모두 없앴습니다.</li>
+<li>YOLOv8·YAMNet·Face Detection·Whisper·LLaMA의 전후처리(Tokenizer, Mel-spectrogram, NMS)와 카메라·오디오 입력을 구현한 데모 앱을 Play Store·App Store에 배포했습니다.</li>
+</ul><p class="stack">Kotlin · Java · C++ · JNI · CMake · Gradle Plugin · Swift · Camera2 · Python · GitHub Actions</p><a class="experience-link" href="portfolio.html#project-zetic-mlange">프로젝트 상세</a></article>
+<article><p class="meta">2020.01 — 2021.08</p><h3>육군본부 <span>SW 개발병</span></h3><ul class="experience-list">
+<li>문서도 인수자도 없는 레거시 업무 프로그램 2건(장군인사관리체계, 장군디지털심사체계)을 Visual Basic에서 C# WinForms로 재개발했습니다. 기존 화면과 업무 로직, Oracle DB·Excel 연동을 그대로 유지했고, 유관 부서와 함께 테스트한 뒤 실제 체계에 적용했습니다.</li>
+</ul><a class="experience-link" href="portfolio.html#project-army-personnel">프로젝트 상세</a></article>
+<article><p class="meta">2019.06 — 2019.12</p><h3>아몽 소프트웨어 <span>현장실습 인턴</span></h3><ul class="experience-list"><li>Unity·Kinect로 볼 터치를 감지하는 어린이용 미니게임을 만들어 키즈카페 3곳 이상에 설치하고 유지보수했습니다. 설치 기기 인증과 실행 시 자동 패치 기능을 구현했습니다.</li></ul><a class="experience-link" href="portfolio.html#project-doplex">프로젝트 상세</a></article>
+</div></section>
+<section class="split-section">
+<h2>프로젝트</h2>
+<div class="timeline">
+<figure class="plate">
+<div class="plate-row">
+<span style="flex:1.6"><video src="images/work/backstage-studio.webm" poster="images/work/backstage-studio-poster.webp" controls muted loop playsinline preload="none" width="1280" height="800" aria-label="backstage.tf 모델 스튜디오에서 2fort 맵 위의 착장을 돌려 보고 바꾸는 영상"></video></span>
+<a href="portfolio.html#project-diggin-room" style="flex:.457"><img src="images/work/diggin-explorer.jpg" alt="Diggin’ Room 음악 탐색 화면" width="316" height="692" loading="lazy"></a>
+</div>
+<figcaption><b>그림 1</b> backstage.tf 모델 스튜디오(영상) · <b>그림 2</b> Diggin’ Room 음악 탐색</figcaption>
+</figure>
+<article><p class="meta">2026.04 기획 · 2026.10 개발 — 현재 · 사이드 프로젝트 · 1인 개발</p><h3><a href="https://backstage.tf">backstage.tf</a> <span>TF2 3D 착장·커뮤니티 서비스</span></h3><ul class="experience-list">
+<li>Steam 계정을 연동해 인벤토리를 불러오고, TF2 아이템 8,000여 개를 9개 클래스에 입혀 실제 게임 맵 위에서 3D로 확인하고 공유하는 서비스입니다. 기획부터 개발, 배포, 운영까지 혼자 맡고 있습니다.</li>
+<li>Kotlin·Ktor API와 PostgreSQL, SvelteKit 웹, Three.js 3D 스튜디오로 만들었고 Jetpack Compose Android 앱을 개발하고 있습니다. 맵은 게임의 PVS 데이터로 보이지 않는 구역을 걸러 그리는 양을 줄였습니다.</li>
+<li>웹은 Cloudflare Workers에, API와 DB는 직접 구축한 홈서버에 두고 Cloudflare Tunnel로만 연결합니다. GitHub Actions로 서명된 릴리스를 배포·롤백하며, 고정 운영비는 월 5달러입니다.</li>
+<li><strong>AI 코딩 에이전트를 구현 파트너로 씁니다.</strong> 범위와 설계 결정은 제가 내려 ADR로 남기고, 에이전트에게는 조사·구현·검증을 맡깁니다. 테스트와 임계값을 약화하지 못하게 하는 규칙을 저장소에 두어 품질을 통제합니다.</li>
+</ul><a class="experience-link" href="portfolio.html#project-backstage">프로젝트 상세 · 인프라 구성 · AI 활용 방식</a></article>
+<article><p class="meta">2023 · 우아한테크코스 팀 프로젝트 · Android 3명, 백엔드 4명</p><h3><a href="portfolio.html#project-diggin-room">Diggin’ Room</a> <span>음악 추천 숏폼 서비스</span></h3><ul class="experience-list">
+<li>앱 기획과 Android 아키텍처(MVVM), 추천 알고리즘 설계를 맡았습니다. Hilt와 비슷한 자동 DI를 직접 만들어 적용하고 ViewModel·Domain 테스트를 작성했습니다. Play Store에 출시해 사용자 약 60명을 확보했습니다.</li>
+<li>팀 저장소 PR 222건 중 43건을 작성했습니다. 백엔드의 추천 로직을 도메인 계층으로 분리하자는 제안이 일정 문제로 미뤄지자, 직접 구현한 PR을 보내 동작하는 코드로 설득해 반영했습니다.<sup class="fn"><a href="#fn1" id="ref1" aria-label="주석 1">1</a></sup></li>
+</ul><a class="experience-link" href="portfolio.html#project-diggin-room">프로젝트 상세</a></article>
+<p><a class="more" href="portfolio.html">프로젝트 모두 보기 →</a></p>
+</div>
+</section>
+<section class="split-section"><h2>오픈소스·발표</h2><div class="timeline">
+<article><p class="meta">2023 · 오픈소스</p><h3><a href="portfolio.html#project-roompager">RoomPager</a> <span>Android 4방향 리사이클링 페이저</span></h3><p>숏폼 영상을 상하좌우로 넘기는 커스텀 뷰 라이브러리입니다. 동시에 로딩하는 뷰를 9개에서 3개로 줄였고, RecyclerView처럼 Adapter·ViewHolder로 쓸 수 있게 만들어 JitPack으로 배포했습니다.<sup class="fn"><a href="#fn2" id="ref2" aria-label="주석 2">2</a></sup></p></article>
+<article><p class="meta">2025.03 · 발표 · 청중 약 50명</p><h3>GDG Korea Android Super Init v6</h3><p>신입 안드로이드 개발자의 AI 스타트업 생존기 (+ Native C++ Code를 Android에서 사용해보기)</p></article>
+<article><p class="meta">2022.07 — 2024.01 · 강의</p><h3>전국기능경기대회 게임개발직종 대비 강의</h3><p>한국게임과학고, 서귀포산업과학고, 여수정보과학고에서 C#·Unity, 기획서 분석과 개발 전략을 강의했습니다.</p></article>
+<article><p class="meta">2022.11 · 강의</p><h3>국민대 소프트웨어학부 웹 동아리 WINK</h3><p>클린 아키텍처와 Android, Jetpack을 이용한 MVVM 구현</p></article>
+</div></section>
+<section class="split-section">
+<h2>기술</h2>
+<dl class="skill-list">
+<div><dt>Android</dt><dd>Kotlin, Java, Coroutines·Flow, Jetpack Compose, Hilt, Retrofit, Multi-Module <span class="where">당근</span> · Custom View, MVVM <span class="where">Diggin’ Room, RoomPager</span></dd></div>
+<div><dt>SDK·네이티브</dt><dd>C, C++, JNI, CMake, Gradle Plugin, Swift, Play Asset·Feature Delivery <span class="where">ZETIC.ai</span> · SDK 내재화·마이그레이션 <span class="where">당근</span></dd></div>
+<div><dt>온디바이스 AI</dt><dd>ONNX Runtime, Qualcomm QNN, TFLite, Core ML, llama.cpp, AWS Device Farm <span class="where">ZETIC.ai</span></dd></div>
+<div><dt>테스트</dt><dd>JUnit, MockK, Robolectric <span class="where">우아한테크코스</span> · GitHub Actions CI <span class="where">ZETIC.ai</span></dd></div>
+<div><dt>서버·운영</dt><dd>Ktor, PostgreSQL, Cloudflare Workers·Tunnel, GitHub Actions <span class="where">backstage.tf</span></dd></div>
+<div><dt>AI 도구</dt><dd>Claude Code 기반 에이전트 개발, ADR·AGENTS.md로 결정과 검증 기준 관리 <span class="where">backstage.tf</span></dd></div>
+</dl>
+</section>
+<section class="split-section"><h2>교육·수상</h2><div class="timeline">
+<article><p class="meta">2023.02 — 2023.11</p><h3>우아한테크코스 <span>Android 5기</span></h3><p>10개월간 Kotlin·Android·객체지향 설계·테스트를 학습하고, 코드 리뷰와 페어 프로그래밍으로 팀 프로젝트 Diggin’ Room을 출시했습니다.</p></article>
+<article><p class="meta">2018.03 — 2024.08</p><h3>국민대학교 <span>소프트웨어학부 졸업 · 학점 3.56 / 4.5</span></h3></article>
+<article><p class="meta">2016.09 · 수상</p><h3>전국기능경기대회 동메달 <span>게임개발직종</span></h3><p>Cocos2d-x 구조를 분석해 C++·DirectX 9 기반 2D 엔진을 직접 만들고, 이 엔진으로 대회 과제 게임을 제작했습니다. <a class="more" href="portfolio.html#project-directx-engine">엔진 상세</a></p></article>
+<article><p class="meta">2015.03 — 2018.02</p><h3>한국게임과학고등학교 <span>컴퓨터게임개발과 졸업</span></h3></article>
+</div></section>
+<section class="split-section print-skip">
+<h2>글</h2>
+<div>
+<ul class="post-list">
+<li><a href="article.html?article=Android%EC%97%90%EC%84%9C%204%EB%B0%A9%ED%96%A5%20%EC%9E%AC%ED%99%9C%EC%9A%A9%20%EA%B0%80%EB%8A%A5%ED%95%9C%20%ED%8E%98%EC%9D%B4%EC%A7%95%20%EB%B7%B0%20%EB%A7%8C%EB%93%A4%EA%B8%B0%20%2B%20Youtube%20WebView%20%EC%9E%AC%EC%83%9D.md">4방향 재활용 페이징 뷰 만들기</a><span>Android</span></li>
+<li><a href="article.html?article=Robolectric%EC%9D%84%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C%20%ED%86%B5%ED%95%A9%20%ED%85%8C%EC%8A%A4%ED%8A%B8.md">Robolectric을 이용한 안드로이드 통합 테스트</a><span>테스트</span></li>
+<li><a href="article.html?article=JVM%20Type%20Erasure%20On%20Kotlin%2C%20Variance.md">JVM Type Erasure와 Kotlin의 변성</a><span>Kotlin</span></li>
+<li><a href="article.html?article=MockK%EC%9D%84%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20Presenter%20%ED%85%8C%EC%8A%A4%ED%8A%B8.md">MockK을 이용한 Presenter 테스트</a><span>테스트</span></li>
+<li><a href="article.html?article=%EC%A2%8B%EC%9D%80%20%ED%85%8C%EC%8A%A4%ED%8A%B8%20%EC%BD%94%EB%93%9C%EB%9E%80.md">좋은 테스트 코드란</a><span>테스트</span></li>
+</ul>
+<p><a class="more" href="articles.html">글 모두 보기 →</a></p>
+</div>
+</section>
+<section class="split-section notes" aria-labelledby="notes-heading">
+<h2 id="notes-heading">주석</h2>
+<ol>
+<li id="fn1">Diggin’ Room 팀 저장소 PR #380 “GenreRecommender를 Domain Layer로 분리”, 머지됨. 저장소 스타 40개. <a href="https://github.com/woowacourse-teams/2023-diggin-room/pull/380">PR #380</a> <a href="#ref1" aria-label="본문으로">↩</a></li>
+<li id="fn2">RoomPager 저장소, v1.0.3, 스타 17개. <a href="https://github.com/DYGames/RoomPager">github.com/DYGames/RoomPager</a> <a href="#ref2" aria-label="본문으로">↩</a></li>
+</ol>
+</section>
+</main>
+<footer class="site-footer container">
+<span>김도엽 · Android 개발자</span>
+<div><a href="mailto:dygames34@gmail.com">Email</a><a href="https://github.com/DYGames">GitHub</a><a class="pdf-action" href="print.html">이력서 PDF</a><a class="pdf-action" href="print-portfolio.html">포트폴리오 PDF</a></div>
+</footer>
 </body>
 </html>

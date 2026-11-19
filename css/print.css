@@ -1,0 +1,113 @@
+/* Print documents: print.html (two-page resume) and print-portfolio.html (selected projects).
+   On screen they show as an A4 sheet; in print they are the PDF itself. */
+.print-tools {
+    padding-block:24px;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:16px;
+    border-bottom:1px solid var(--line);
+    font-size:13px;
+}
+.print-tools > p { flex:1 1 300px; }
+.print-tools button {
+    border:0;
+    border-radius:6px;
+    padding:12px 20px;
+    background:var(--accent);
+    color:white;
+}
+.print-tools button:disabled { opacity:.5; cursor:wait; }
+#print-status { flex-basis:100%; color:var(--muted); }
+
+.print-document { --muted:#555f57; --line:#ced5ce; }
+.print-document > main { font-size:9.4pt; line-height:1.55; }
+
+/* Shared header: name on the left, contact on the right */
+.resume-head { display:flex; justify-content:space-between; align-items:flex-end; gap:8mm; padding-bottom:3.5mm; border-bottom:1.5px solid var(--ink); }
+.resume-head h1 { font-size:22pt; line-height:1.15; }
+.resume-head h1 span { font-size:11pt; font-weight:500; color:var(--muted); letter-spacing:0; margin-left:2mm; }
+.resume-head .lead { margin-top:1.2mm; font-size:10.5pt; font-weight:600; }
+.resume-contact { display:grid; gap:.4mm; text-align:right; font-family:var(--mono); font-size:8pt; line-height:1.5; color:var(--muted); }
+.resume-contact a,.resume-contact span { color:var(--ink); }
+
+/* Resume. Four levels, each with its own mark:
+   section (accent heading + rule) > job (large name, date, top rule) > work item (accent bar) > bullet. */
+.resume-summary { margin:3.5mm 0 0; padding-left:1.1em; }
+.resume-summary li + li { margin-top:.6mm; }
+.resume section { margin-top:5.5mm; }
+.resume h2 { font-size:12pt; font-weight:800; letter-spacing:.02em; color:var(--accent); padding-bottom:1.2mm; border-bottom:1.5px solid var(--accent); }
+.resume .job { margin-top:3.2mm; padding-top:3mm; border-top:1px solid var(--line); }
+.resume h2 + .job { border-top:0; padding-top:0; }
+.resume .job > header { display:flex; justify-content:space-between; align-items:baseline; gap:4mm; break-after:avoid; }
+.resume h3 { font-size:12pt; font-weight:800; letter-spacing:-.02em; }
+.resume h3 span { font-size:8.6pt; font-weight:500; letter-spacing:0; color:var(--muted); margin-left:2mm; }
+.resume .job > header .meta { font-size:8.4pt; font-weight:500; color:var(--ink); white-space:nowrap; }
+.resume .chips { display:flex; flex-wrap:wrap; gap:1mm; margin-top:1.4mm; }
+.resume .chips span { padding:.2mm 1.8mm; border-radius:1mm; background:#eef0ec; font-family:var(--mono); font-size:7.2pt; color:#3d443f; }
+.resume .context { margin-top:1.6mm; color:var(--muted); }
+.resume .work { margin-top:2.4mm; padding-left:3mm; border-left:2.5px solid var(--accent); break-inside:avoid; }
+.resume h4 { font-size:9.8pt; font-weight:700; break-after:avoid; }
+.resume h4 span { font-weight:400; color:var(--muted); font-size:8.2pt; margin-left:1.5mm; }
+.resume ul { margin:.8mm 0 0; padding-left:1.15em; }
+.resume .job > ul { margin-top:1.4mm; }
+.resume li { break-inside:avoid; }
+.resume li + li { margin-top:.4mm; }
+.resume li::marker { color:#9aa39c; }
+.resume li.result { font-weight:650; }
+.resume li.result::marker { color:var(--accent); }
+.resume .job.minor h3 { font-size:10.2pt; }
+.resume .job.minor { margin-top:2.4mm; padding-top:2.2mm; }
+.resume-skills { margin-top:2.5mm; }
+.resume-skills > div { display:grid; grid-template-columns:25mm minmax(0,1fr); gap:3mm; padding:.4mm 0; }
+.resume-skills dt { font-weight:700; }
+.resume-rows { list-style:none; padding:0!important; margin-top:2.5mm!important; }
+.resume-rows li { display:grid; grid-template-columns:33mm minmax(0,1fr); gap:3mm; padding:.4mm 0; }
+
+/* Portfolio: project details in a single A4 column */
+.portfolio-document .project-details-list { margin-top:2mm; }
+.portfolio-document .project-detail { display:block; padding:5mm 0 2mm; border-top:0; border-bottom:1px solid var(--line); }
+.portfolio-document .project-detail:last-child { border-bottom:0; }
+.portfolio-document .project-detail-heading { padding-bottom:2.5mm; break-after:avoid; }
+.portfolio-document .project-detail-heading h3 { font-size:13pt; }
+.portfolio-document .project-detail-heading p { font-size:7.8pt; margin-top:1mm; }
+.portfolio-document .detail-links { font-size:8pt; margin-bottom:2.5mm; }
+.portfolio-document .project-facts > div { display:grid; grid-template-columns:23mm minmax(0,1fr); gap:4mm; margin-bottom:2.2mm; break-inside:avoid; }
+.portfolio-document .project-facts dt { font-size:9.4pt; }
+.portfolio-document .diagram-row { gap:4mm; margin:3mm 0 4mm; }
+.portfolio-document .diagram { max-width:160mm; margin-inline:auto; width:100%; break-inside:avoid; }
+.portfolio-document .project-attachments { margin-top:2mm; border:0; background:transparent; }
+.portfolio-document .project-attachments > summary { display:none; }
+.portfolio-document .project-attachments-content { padding:0 0 2mm; }
+.portfolio-document .project-media h4 { margin:2mm 0; font-size:9pt; break-after:avoid; }
+.portfolio-document .project-media-content { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4mm; align-items:start; }
+.portfolio-document .project-detail figure { break-inside:avoid; }
+.portfolio-document .media-image { padding:0; background:transparent; }
+.portfolio-document .project-media img { max-height:62mm; border:1px solid var(--line); border-radius:3px; }
+.portfolio-document .project-detail figcaption { padding-top:1.5mm; }
+.portfolio-document .project-detail figcaption strong { font-size:8.4pt; }
+.portfolio-document .project-detail figcaption span { font-size:7.8pt; }
+.portfolio-document .diagram figcaption strong,.portfolio-document .diagram figcaption span { display:inline; margin-right:1.5mm; }
+
+@media screen {
+    .print-document { background:#e9ece7; }
+    .print-document > main {
+        max-width:210mm;
+        margin:32px auto;
+        padding:13mm 15mm;
+        background:white;
+        box-shadow:0 4px 24px #20292310;
+    }
+}
+@media screen and (max-width:700px) {
+    .print-document > main { margin:16px auto; padding:24px; }
+    .resume-head { flex-direction:column; align-items:flex-start; }
+    .resume-contact { text-align:left; }
+}
+
+@page { size:A4; margin:13mm 15mm; }
+@media print {
+    .print-tools { display:none!important; }
+    .print-document a { color:inherit; text-decoration:none; }
+    .print-document p,.print-document li,.print-document dd { orphans:3; widows:3; }
+}

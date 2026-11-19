@@ -28,8 +28,7 @@ function renderArticles() {
         summary.textContent = article.summary;
         const arrow = document.createElement('span');
         arrow.className = 'row-arrow';
-        arrow.textContent = '↗';
-        arrow.setAttribute('aria-hidden', 'true');
+        arrow.textContent = article.year || '';
         content.append(title, summary);
         link.append(topic, content, arrow);
         item.append(link);

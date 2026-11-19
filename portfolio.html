@@ -3,54 +3,147 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="김도엽 · Android, 모바일 네이티브, 게임 개발">
-<title>Portfolio · DYGames</title>
+<title>프로젝트 · 김도엽</title>
+<meta name="description" content="당근 Feature Flag SDK 내재화, ZETIC.ai 온디바이스 AI 추론 라이브러리, RoomPager 오픈소스 등 Android 개발자 김도엽의 프로젝트 상세.">
+<meta name="author" content="김도엽">
+<meta name="theme-color" content="#f6f4ee">
+<link rel="canonical" href="https://dygames.github.io/portfolio.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="김도엽 · Android 개발자">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="프로젝트 · 김도엽">
+<meta property="og:description" content="당근 Feature Flag SDK 내재화, ZETIC.ai 온디바이스 AI 추론 라이브러리, RoomPager 오픈소스 등 Android 개발자 김도엽의 프로젝트 상세.">
+<meta property="og:url" content="https://dygames.github.io/portfolio.html">
+<meta property="og:image" content="https://dygames.github.io/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="css/style.css">
-
 </head>
 <body>
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
-<header class="site-header"><div class="header-inner"><a class="brand" href="about.html">DYGames</a><nav aria-label="주 메뉴"><a href="about.html">About</a><a href="portfolio.html" aria-current="page">Portfolio</a><a href="index.html">Articles</a></nav></div></header>
-<main id="main" class="container"><div class="page-intro"><h1>Portfolio</h1></div><div class="project-grid">
-<a class="project-card" href="#project-karrot-sdk"><h2>당근 · Feature Flag SDK</h2><p class="project-subtitle">Unleash SDK 내재화</p><p>Exposure 측정 문제에 대응한 SDK 내재화 프로젝트 리드. 기존 데이터 마이그레이션과 사용자별 On/Off 구현.</p><div class="tags"><span>Kotlin</span><span>SDK</span><span>Multi-Module</span></div><span class="project-link">상세 ↓</span></a>
-<a class="project-card" href="#project-karrot-settings"><h2>당근 · 설정 화면</h2><p class="project-subtitle">Jetpack Compose 기반 설정 화면 개편</p><p>TechSpec 작성과 단계별 개발 주도. 설정 화면과 Material 3 기반 디자인 시스템 컴포넌트 구현.</p><div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span></div><span class="project-link">상세 ↓</span></a>
-<a class="project-card" href="#project-zetic-mlange"><h2>ZETIC.MLange</h2><p class="project-subtitle">온디바이스 AI 추론 라이브러리</p><p>JNI·Swift 인터페이스와 빌드 구조 설계. 언어 간 객체 수명 관리, AWS Device Farm 기반 추론 성능 측정.</p><div class="tags"><span>Android</span><span>iOS</span><span>C++</span><span>JNI</span></div><span class="project-link">상세 ↓</span></a><a class="project-card" href="#project-diggin-room"><h2>Diggin’ Room</h2><p class="project-subtitle">음악 추천 숏폼 서비스</p><p>앱 기획·Android 구조 설계와 YouTube 플레이어 구현. 백엔드 추천 로직 분리 PR 작성. 서비스 사용자 약 60명.</p><div class="tags"><span>Kotlin</span><span>MVVM</span><span>YouTube API</span></div><span class="project-link">상세 ↓</span></a><a class="project-card" href="#project-roompager"><h2>RoomPager</h2><p class="project-subtitle">Android 4방향 리사이클링 페이저</p><p>커스텀 뷰 개발 및 Maven 배포. 재사용 뷰를 9개에서 3개로 줄여 로딩 부하 감소.</p><div class="tags"><span>Kotlin</span><span>Custom View</span><span>Open Source</span></div><span class="project-link">상세 ↓</span></a><a class="project-card" href="#project-tab-share"><h2>Tab-share</h2><p class="project-subtitle">웹 기타 악보 편집기</p><p>악보 파일 포맷 정의. Canvas 기반 편집과 SoundFont 기반 재생 구현.</p><div class="tags"><span>React</span><span>JavaScript</span><span>Canvas</span></div><span class="project-link">상세 ↓</span></a><a class="project-card" href="#project-doplex"><h2>Doplex</h2><p class="project-subtitle">Kinect 기반 어린이용 미니게임</p><p>볼 터치 인식, 게임 로직, 기기 인증과 자동 업데이트 구현. 현장 설치 및 유지보수.</p><div class="tags"><span>Unity</span><span>C#</span><span>Kinect</span></div><span class="project-link">상세 ↓</span></a><a class="project-card" href="#project-directx-engine"><h2>DirectX 2D Game Engine</h2><p class="project-subtitle">DirectX 9 기반 2D 게임 엔진</p><p>대회용 C++ 프레임워크 제작. 오브젝트 계층·렌더링·입력·충돌 구현 후 게임 제작에 사용.</p><div class="tags"><span>C++</span><span>DirectX</span><span>2D</span></div><span class="project-link">상세 ↓</span></a></div><section id="project-details" class="portfolio-details"><h2>프로젝트 상세</h2>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="index.html">김도엽</a>
+<nav aria-label="주 메뉴">
+<a href="index.html">이력</a>
+<a href="portfolio.html" aria-current="page">프로젝트</a>
+<a href="articles.html">글</a>
+</nav>
+</div>
+</header>
+<main id="main" class="container"><svg class="diagram-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><marker id="diagram-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs></svg><div class="page-intro"><h1>프로젝트</h1><p>회사에서 한 일을 먼저, 그다음 개인·팀 프로젝트를 적었습니다. 맡은 범위와 구조, 풀어야 했던 문제를 중심으로 정리했습니다. 학생 때 만든 게임과 그 밖의 작업은 아래 <a class="more" href="#earlier-work">이전 작업</a>에 있습니다.</p></div><div class="project-grid"><a class="project-card" href="#project-karrot-sdk"><h2>당근 · Feature Flag SDK</h2><p class="project-subtitle">Unleash SDK 포크·내재화</p><p>초기화 경합을 해소해 Exposure 정상 응답률을 평균 80%에서 99%로 개선. 레이어드 구조로 리팩터링하고 기존 데이터를 마이그레이션해 전체 사용자에게 배포. 단독 담당.</p><div class="tags"><span>Kotlin</span><span>SDK</span><span>Coroutines</span><span>Multi-Module</span></div><span class="project-link">상세 보기</span></a>
+<a class="project-card" href="#project-karrot-settings"><h2>당근 · 설정 화면</h2><p class="project-subtitle">Jetpack Compose 기반 설정 화면 개편</p><p>TechSpec 작성과 두 단계 출시. 하위 메뉴 10개 이상의 설정 화면과 디자인 시스템 Radio 컴포넌트 구현, A/B 테스트로 단계적 롤아웃.</p><div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span></div><span class="project-link">상세 보기</span></a>
+<a class="project-card" href="#project-karrot-qr"><h2>당근 · QR 코드 인식</h2><p class="project-subtitle">온디바이스 AI로 QR 코드 인식률 개선</p><p>CNN·SR 모델을 조합한 AI 파이프라인 설계. JNI 구간의 경합과 메모리 누수 해소.</p><div class="tags"><span>Kotlin</span><span>JNI</span><span>On-device AI</span></div><span class="project-link">상세 보기</span></a>
+<a class="project-card" href="#project-zetic-mlange"><h2>ZETIC.MLange</h2><p class="project-subtitle">온디바이스 AI 추론 라이브러리</p><p>C++ 추론 라이브러리를 JNI·Swift로 Android·iOS SDK에 연결. 언어 간 객체 수명 관리, 프레임 복사 제거, AWS Device Farm 기기 약 100대 벤치마크 자동화.</p><div class="tags"><span>Android</span><span>iOS</span><span>C++</span><span>JNI</span></div><span class="project-link">상세 보기</span></a>
+<a class="project-card" href="#project-backstage"><h2>backstage.tf</h2><p class="project-subtitle">TF2 3D 착장·커뮤니티 서비스 (사이드 프로젝트)</p><p>기획부터 API·웹·3D·Android 앱·홈서버 운영까지 1인 개발. AI 코딩 에이전트에게 조사·구현·검증을 맡기고 설계 결정과 검증 기준은 직접 관리.</p><div class="tags"><span>Kotlin·Ktor</span><span>Compose</span><span>Three.js</span><span>Cloudflare</span><span>AI 에이전트</span></div><span class="project-link">상세 보기</span></a>
+<a class="project-card" href="#project-diggin-room"><h2>Diggin’ Room</h2><p class="project-subtitle">음악 추천 숏폼 서비스</p><p>7인 팀에서 앱 기획·Android 구조 설계와 YouTube 플레이어 구현. 백엔드 추천 로직 분리 PR 작성. Play Store 출시, 사용자 약 60명.</p><div class="tags"><span>Kotlin</span><span>MVVM</span><span>YouTube API</span></div><span class="project-link">상세 보기</span></a>
+<a class="project-card" href="#project-roompager"><h2>RoomPager</h2><p class="project-subtitle">Android 4방향 리사이클링 페이저</p><p>WebView와 함께 쓰는 4방향 커스텀 페이저. 동시에 로딩하는 뷰를 9개에서 3개로 줄이고 JitPack으로 배포.</p><div class="tags"><span>Kotlin</span><span>Custom View</span><span>Open Source</span></div><span class="project-link">상세 보기</span></a></div><section id="project-details" class="portfolio-details"><h2>프로젝트 상세</h2>
 <div class="project-details-list">
-<section id="project-karrot-sdk" class="project-detail" aria-labelledby="heading-karrot-sdk" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-karrot-sdk">당근 · Feature Flag SDK</h3><p>당근 · 2026.01 — 2026.04 · Unleash SDK 내재화</p></header><div class="project-detail-body"><dl class="project-facts">
-<div><dt>배경·역할</dt><dd>당근 모바일실 Android 팀에서 기존 오픈소스 SDK의 Exposure 측정 문제에 대응하는 내재화 프로젝트를 리드했습니다. Feature Flag SDK를 직접 구현했습니다.</dd></div>
-<div><dt>구조</dt><dd>Repository와 EventDispatcher 패턴을 도입해 데이터 처리와 이벤트 전달의 책임을 나눴습니다. SDK 구성요소 간 결합도를 줄이는 방향으로 구조를 정리했습니다.</dd></div>
-<div><dt>전환 처리</dt><dd>기존 SDK가 저장한 데이터를 새 SDK로 자동 마이그레이션하도록 구현했습니다. 사용자 단위로 기능을 켜거나 끌 수 있는 제어 기능도 추가했습니다.</dd></div>
-</dl></div></section>
-<section id="project-karrot-settings" class="project-detail" aria-labelledby="heading-karrot-settings" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-karrot-settings">당근 · 설정 화면</h3><p>당근 · 2026.01 — 2026.04 · Jetpack Compose 기반 설정 화면 개편</p></header><div class="project-detail-body"><dl class="project-facts">
-<div><dt>역할</dt><dd>당근 Android 앱 설정 화면 개편의 TechSpec을 작성하고 Phase 1·2에 걸친 개발을 주도했습니다.</dd></div>
-<div><dt>화면 구현</dt><dd>Material 3 기반 디자인 시스템을 적용해 설정 목록, 사용자 관리, 동영상 자동 재생 설정 등 신규 화면을 개발했습니다.</dd></div>
-<div><dt>컴포넌트</dt><dd>당근 디자인 시스템의 Radio 컴포넌트를 구현하고, 앱 설정에 필요한 선택 UI를 구성했습니다.</dd></div>
-</dl></div></section>
+<section id="project-karrot-sdk" class="project-detail" aria-labelledby="heading-karrot-sdk" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-karrot-sdk">당근 · Feature Flag SDK</h3><p>당근 인턴 · 2026.01 — 2026.04 · Unleash SDK 포크·내재화 · 단독 담당</p></header><div class="project-detail-body">
 
-<section id="project-zetic-mlange" class="project-detail" aria-labelledby="heading-zetic-mlange" tabindex="-1">
-<header class="project-detail-heading"><h3 id="heading-zetic-mlange">ZETIC.MLange</h3><p>ZETIC.ai · 2024.06 — 2025.12 · 온디바이스 AI 추론 라이브러리</p></header>
-<div class="project-detail-body">
-<div class="detail-links"><a href="https://zetic.ai/mlange">서비스 ↗</a></div>
 <dl class="project-facts">
-<div><dt>담당 범위</dt><dd>ZETIC.ai에서 Android·iOS용 온디바이스 AI 추론 라이브러리, 기기 벤치마킹 시스템과 데모 앱을 개발했습니다. C++ 코어와 Kotlin·Swift 인터페이스, 빌드 구조를 함께 다뤘습니다.</dd></div>
-<div><dt>라이브러리</dt><dd>ONNX Runtime·Qualcomm QNN·TFLite SDK를 이용한 추론 기능을 구현했습니다. Android Studio·Xcode에서 사용할 수 있도록 Gradle·CMake 기반 빌드 구조를 설계했습니다.</dd></div>
-<div><dt>메모리 관리</dt><dd>Java의 GC와 네이티브 객체의 수명이 다른 환경에서 JNI·Swift 인터페이스를 개발했습니다. 비동기 호출을 포함한 언어 간 객체 생명주기를 맞추고, 래핑 과정의 메모리 사용과 누수를 관리했습니다.</dd></div>
-<div><dt>벤치마킹</dt><dd>기기별 모델 런타임 선택에 사용할 측정 시스템을 만들었습니다. Python·boto3로 AWS Device Farm 테스트 패키지를 생성·배포하고, Android·iOS에서 추론 시간과 SNR을 측정했습니다. 결과는 기기·런타임·칩 종류별 보고서로 정리했습니다.</dd></div>
-<div><dt>앱 배포</dt><dd>YOLOv8·YAMNet·Face Detection·Whisper·LLaMA 모델용 전후처리를 구현했습니다. Tokenizer·Mel-spectrogram·NMS와 Camera2·오디오 입력을 연결한 데모 앱을 Play Store·App Store에 배포했습니다.</dd></div>
+<div><dt>문제</dt><dd>A/B 테스트에서 SDK의 초기화 완료 콜백과 플래그를 조회하는 스레드 사이에 경합(Race Condition)이 있었습니다. 초기화가 끝나기 전에 조회가 먼저 실행되면 잘못된 값이 반환되어 실험의 Exposure 측정이 틀어졌습니다. 초기화에 실패하면 지수 백오프로 재시도하는데, 이때 기다리는 시간도 지나치게 길었습니다.</dd></div>
+<div><dt>접근</dt><dd>새 SDK를 만들기보다 검증된 오픈소스를 고쳐 내재화하는 쪽이 맞다고 판단했습니다. Unleash Android SDK를 포크해 초기화 전 요청 처리와 재시도 로직을 고쳤고, 프로젝트를 혼자 맡아 진행했습니다.</dd></div>
+<div><dt>구조</dt><dd>이후 유지보수가 쉽도록 레이어드 아키텍처로 리팩터링했습니다. Repository와 EventDispatcher로 데이터 처리와 이벤트 전달의 책임을 나누고 구성요소 간 결합도를 줄였습니다.</dd></div>
+<div><dt>전환 처리</dt><dd>기존 SDK가 저장한 데이터를 새 SDK로 자동 마이그레이션해 사용자가 교체를 의식하지 않게 했습니다. 특정 사용자에게 플래그 값을 강제로 지정하는 기능도 추가해, 실험 조건과 무관하게 원하는 계정에서 기능을 켜고 끌 수 있게 했습니다.</dd></div>
+<div><dt>결과</dt><dd>Exposure 정상 응답률이 평균 80%에서 99%로 올랐습니다. 프로덕션에 배포해 당근 앱 전체 사용자에게 롤아웃했습니다.</dd></div>
+</dl>
+<div class="diagram-row"><figure class="diagram"><svg viewBox="0 0 760 220" role="img" aria-labelledby="race-title race-desc"><title id="race-title">Feature Flag SDK 초기화 경합</title><desc id="race-desc">수정 전에는 플래그 조회 스레드가 초기화 완료 콜백보다 먼저 실행되면 잘못된 값이 반환되어 Exposure가 틀리게 기록됐습니다. 수정 후에는 초기화 완료와 조회의 순서를 보장해 올바른 값과 Exposure가 기록됩니다.</desc>
+<text class="lane-label bad" x="20" y="24">수정 전 · 조회 스레드가 초기화 완료 콜백보다 먼저 실행</text><g class="node"><rect x="20" y="34" width="150" height="54" rx="6"/><text x="95.0" y="58.0">앱 시작</text><text class="sub" x="95.0" y="75.0">SDK 초기화 시작</text></g><g class="node"><rect x="210" y="34" width="150" height="54" rx="6"/><text x="285.0" y="58.0">플래그 조회</text><text class="sub" x="285.0" y="75.0">초기화 완료 전</text></g><g class="node bad"><rect x="400" y="34" width="150" height="54" rx="6"/><text x="475.0" y="66.0">잘못된 값 반환</text></g><g class="node bad"><rect x="590" y="34" width="150" height="54" rx="6"/><text x="665.0" y="58.0">Exposure 오기록</text><text class="sub" x="665.0" y="75.0">실험 결과 왜곡</text></g><g class="edge"><path d="M170 61H210"/><path d="M360 61H400"/><path d="M550 61H590"/></g><text class="lane-label good" x="20" y="136">수정 후 · 초기화 완료와 조회의 순서를 보장</text><g class="node"><rect x="20" y="146" width="150" height="54" rx="6"/><text x="95.0" y="170.0">앱 시작</text><text class="sub" x="95.0" y="187.0">SDK 초기화 시작</text></g><g class="node"><rect x="210" y="146" width="150" height="54" rx="6"/><text x="285.0" y="170.0">플래그 조회</text><text class="sub" x="285.0" y="187.0">초기화 완료 전</text></g><g class="node good"><rect x="400" y="146" width="150" height="54" rx="6"/><text x="475.0" y="170.0">순서 보장</text><text class="sub" x="475.0" y="187.0">완료 콜백 이후 응답</text></g><g class="node good"><rect x="590" y="146" width="150" height="54" rx="6"/><text x="665.0" y="170.0">올바른 값 반환</text><text class="sub" x="665.0" y="187.0">Exposure 정상 기록</text></g><g class="edge"><path d="M170 173H210"/><path d="M360 173H400"/><path d="M550 173H590"/></g>
+</svg><figcaption><strong>초기화 경합</strong><span>Exposure 정상 응답률 평균 80% → 99%</span></figcaption></figure><figure class="diagram"><svg viewBox="0 0 760 200" role="img" aria-labelledby="layers-title layers-desc"><title id="layers-title">Feature Flag SDK 레이어 구조</title><desc id="layers-desc">앱이 SDK API로 플래그를 조회하면, Repository가 플래그 데이터를 처리하고 EventDispatcher가 이벤트를 전달합니다. 둘 다 Unleash 서버와 통신합니다.</desc>
+<g class="node"><rect x="20" y="72" width="140" height="56" rx="6"/><text x="90.0" y="97.0">앱</text><text class="sub" x="90.0" y="114.0">플래그 조회</text></g><g class="node"><rect x="200" y="72" width="140" height="56" rx="6"/><text x="270.0" y="105.0">SDK API</text></g><g class="node"><rect x="390" y="20" width="210" height="56" rx="6"/><text x="495.0" y="45.0">Repository</text><text class="sub" x="495.0" y="62.0">플래그 데이터 처리</text></g><g class="node"><rect x="390" y="124" width="210" height="56" rx="6"/><text x="495.0" y="149.0">EventDispatcher</text><text class="sub" x="495.0" y="166.0">Exposure 등 이벤트 전달</text></g><g class="node"><rect x="650" y="20" width="90" height="160" rx="6"/><text x="695.0" y="97.0">서버</text><text class="sub" x="695.0" y="114.0">Unleash</text></g><g class="edge"><path d="M160 100H200"/><path d="M340 100H365V48H390"/><path d="M340 100H365V152H390"/><path d="M600 48H650"/><path d="M600 152H650"/></g>
+</svg><figcaption><strong>레이어 구조</strong><span>데이터 처리와 이벤트 전달의 책임을 분리</span></figcaption></figure></div>
+</div></section>
+<section id="project-karrot-settings" class="project-detail" aria-labelledby="heading-karrot-settings" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-karrot-settings">당근 · 설정 화면</h3><p>당근 인턴 · 2026.01 — 2026.04 · Jetpack Compose 기반 설정 화면 개편</p></header><div class="project-detail-body">
+
+<dl class="project-facts">
+<div><dt>역할</dt><dd>당근 Android 앱 설정 화면 개편의 TechSpec을 작성해 팀 리뷰를 받고, Phase 1·2로 나눠 개발해 두 단계 모두 출시했습니다.</dd></div>
+<div><dt>화면 구현</dt><dd>Material 3 기반 디자인 시스템을 적용해 설정 목록과 사용자 관리, 동영상 자동 재생 설정 등 10개가 넘는 하위 메뉴를 Jetpack Compose로 개발했습니다.</dd></div>
+<div><dt>설정 DSL</dt><dd>설정 항목을 정의하는 도메인 로직을 Kotlin DSL로 바꿨습니다.</dd></div>
+<div><dt>컴포넌트</dt><dd>당근 디자인 시스템의 Radio 컴포넌트를 구현하고, 앱 설정에 필요한 선택 UI를 구성했습니다.</dd></div>
+<div><dt>배포</dt><dd>A/B 테스트로 배포 비율을 단계적으로 올리며 오류율을 확인했고, 문제가 없음을 확인한 뒤 전체 롤아웃했습니다.</dd></div>
+<div><dt>일본 서비스</dt><dd>홈 화면 버튼을 없애고 옮기는 작업을 맡았습니다. 요구사항은 단순했지만 같은 로직이 2개 모듈에 중복돼 있어, 버튼을 옮기면 모듈 사이로 로직도 옮겨야 했습니다. 중복 로직을 공통으로 추출해 한 곳에서 관리하도록 바꿨고, 이후 다른 화면에서도 같은 로직을 그대로 가져다 쓸 수 있게 됐습니다.</dd></div>
 </dl>
 </div></section>
+<section id="project-karrot-qr" class="project-detail" aria-labelledby="heading-karrot-qr" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-karrot-qr">당근 · QR 코드 인식</h3><p>당근 인턴 · 2026.01 — 2026.04 · 온디바이스 AI로 QR 코드 인식률 개선</p></header><div class="project-detail-body">
 
-<section id="project-diggin-room" class="project-detail" aria-labelledby="heading-diggin-room" tabindex="-1">
-<header class="project-detail-heading"><h3 id="heading-diggin-room">Diggin’ Room</h3><p>음악 추천 숏폼 서비스</p></header>
-<div class="project-detail-body">
-<div class="detail-links"><a href="https://github.com/woowacourse-teams/2023-diggin-room">GitHub ↗</a><a href="https://play.google.com/store/apps/details?id=com.digginroom.digginroom">Play Store ↗</a></div>
 <dl class="project-facts">
-<div><dt>서비스·역할</dt><dd>사용자의 탐색 행동을 바탕으로 음악을 추천하는 숏폼 서비스입니다. 초기 아이디어와 앱 흐름을 기획하고, Android 아키텍처·가중치 기반 추천 알고리즘·영상 플레이어를 구현했습니다. 팀 서비스 사용자 약 60명을 확보했습니다.</dd></div>
-<div><dt>영상 재생</dt><dd>처음에는 HLS 직접 스트리밍을 검토했지만, YouTube 음악 데이터를 활용하고 개발 기간을 줄이기 위해 WebView와 IFrame API를 선택했습니다. JavaScript로 로딩·재생·일시정지를 제어하고, 상태를 Kotlin에 전달하도록 인터페이스를 연결했습니다.</dd></div>
-<div><dt>페이징</dt><dd>세로 스와이프로 탐색하고 가로 스와이프로 선호하지 않는 음악을 넘기는 동작을 구현했습니다. RoomPager의 페이징 상태에 따라 화면 밖 플레이어를 미리 로딩하고 현재 영상의 재생을 제어했습니다.</dd></div>
-<div><dt>의존성 관리</dt><dd>객체 수가 늘어나며 수동 의존 관계 관리가 복잡해졌습니다. Reflection으로 생성자를 탐색해 객체를 주입하는 기능을 만들고, Singleton·Qualifier·Lifecycle 어노테이션과 초기 관계를 표현하는 Kotlin DSL을 지원했습니다.</dd></div>
-<div><dt>추천 로직 분리</dt><dd>Spring Service에 들어 있던 추천 알고리즘을 도메인 계층으로 옮겼습니다. Repository를 참조하는 RoomRecommender를 구현하고 <a href="https://github.com/woowacourse-teams/2023-diggin-room/pull/380">백엔드 수정 PR</a>을 작성했습니다. 팀과 구현 내용을 논의한 뒤 반영했습니다.</dd></div>
-<div><dt>실행 결과 확인</dt><dd>네트워크 요청과 도메인 로직의 성공·실패를 확인하기 위해 Kotlin Result를 활용한 LogResult를 구현했습니다. 설정한 채널에 따라 콘솔이나 Firebase로 결과를 기록하도록 했습니다.</dd></div>
+<div><dt>목표</dt><dd>앱에서 QR 코드가 잘 인식되지 않는 경우를 온디바이스 AI로 줄이는 프로젝트였습니다. ZETIC.ai에서 온디바이스 추론 SDK를 만든 경험을 그대로 이어 쓸 수 있었습니다.</dd></div>
+<div><dt>파이프라인</dt><dd>CNN 모델과 SR(초해상도) 모델을 조합한 AI 파이프라인을 설계했습니다.</dd></div>
+<div><dt>네이티브</dt><dd>추론을 호출하는 JNI 구간에서 스레드 경합을 없애고, 메모리 사용을 최적화하고 누수를 해소했습니다.</dd></div>
+</dl>
+</div></section>
+<section id="project-zetic-mlange" class="project-detail" aria-labelledby="heading-zetic-mlange" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-zetic-mlange">ZETIC.MLange</h3><p>ZETIC.ai · Software Engineer(정규직) · 2024.06 — 2025.12 · 온디바이스 AI 추론 라이브러리</p></header><div class="project-detail-body">
+<div class="detail-links"><a href="https://zetic.ai/melange/">서비스 (현 Melange)</a><a href="https://docs.zetic.ai/">문서</a><a href="https://github.com/zetic-ai/ZETIC_Melange_apps">예제 앱 소스</a></div>
+<dl class="project-facts">
+<div><dt>팀·역할</dt><dd>4명 규모 팀의 초기 개발자로 입사해, 처음에는 대표와 둘이서 모든 제품을 개발했습니다. 담당을 나누지 않고 전 제품을 함께 만드는 팀이었고, 그 안에서 Android·iOS SDK와 데모 앱 등 모바일 쪽을 가장 깊게 맡았습니다.</dd></div>
+<div><dt>라이브러리</dt><dd>C++ 추론 라이브러리와 ONNX Runtime·Qualcomm QNN·TFLite·Apple Core ML·llama.cpp 5개 런타임을 빌드해 Android·iOS SDK에 연결했습니다. Android Studio와 Xcode에서 바로 쓸 수 있도록 Gradle·CMake 기반으로 빌드를 구성했습니다.</dd></div>
+<div><dt>구조 확장</dt><dd>대표가 잡아 둔 초기 구조를 넘겨받아 유지보수했습니다. 런타임과 기능이 늘어나는 동안 객체지향 원칙과 클린 아키텍처에 맞춰 계층과 책임을 나누며 구조를 확장했습니다.</dd></div>
+<div><dt>SDK 배포</dt><dd>모델 파일은 Play Asset Delivery로 서빙하고, 런타임 라이브러리는 Play Feature Delivery로 나눠 기기의 SoC에 맞는 것만 받도록 했습니다. SDK를 쓰는 앱이 이 구성을 직접 하지 않아도 되도록 두 기능을 자동으로 설정하는 Gradle Plugin을 만들었습니다.</dd></div>
+<div><dt>CI</dt><dd>GitHub Actions로 SDK의 빌드와 테스트를 자동화했습니다.</dd></div>
+<div><dt>메모리 관리</dt><dd>Java의 GC와 네이티브 객체의 수명이 다른 환경에서 JNI·Swift 인터페이스를 개발했습니다. 비동기 호출을 포함한 언어 간 객체 생명주기를 맞추고, 래핑 과정의 메모리 사용과 누수를 관리했습니다.</dd></div>
+<div><dt>카메라 데모 최적화</dt><dd>YOLOv8 실시간 객체 탐지 앱에서 카메라 프레임이 JVM 힙에 저장됐다가 추론을 위해 네이티브 힙으로 복사되고, 여러 라이브러리를 거치며 메모리가 낭비됐습니다. Direct ByteBuffer로 네이티브 힙에 한 번 할당한 버퍼를 추론부터 결과 시각화까지 함께 쓰게 하고, 네이티브 쪽에 메모리 풀을 구현해 프레임마다 생기는 할당을 없앴습니다. 같은 프레임 데이터를 두고 일어나던 중복 할당과 복사를 모두 제거했습니다.</dd></div>
+<div><dt>벤치마킹</dt><dd>기기마다 가장 알맞은 런타임을 고르기 위한 측정 시스템을 만들었습니다. 이전에는 adb로 연결한 기기 한 대에서만 수동으로 측정했습니다. Python·boto3로 AWS Device Farm 테스트 패키지를 생성·배포하고, Android·iOS 기기 약 100대에서 추론 시간과 SNR을 측정해 기기·런타임·칩 종류별 보고서로 정리했습니다. 현재 서비스는 200대 이상의 실기기 벤치마크를 제공합니다(zetic.ai 공개 수치, 2026.11 기준).</dd></div>
+<div><dt>데모 앱</dt><dd>YOLOv8·YAMNet·Face Detection·Whisper·LLaMA 모델의 전후처리(Tokenizer, Mel-spectrogram, NMS)와 Camera2·오디오 입력을 구현한 데모 앱을 Play Store·App Store에 배포했습니다.</dd></div>
+<div><dt>발표</dt><dd>이 경험을 정리해 GDG Korea Android Super Init v6에서 “신입 안드로이드 개발자의 AI 스타트업 생존기 (+ Native C++ Code를 Android에서 사용해보기)”를 발표했습니다(2025.03, 청중 약 50명).</dd></div>
+</dl>
+<div class="diagram-row"><figure class="diagram"><svg viewBox="0 0 760 286" role="img" aria-labelledby="sdk-title sdk-desc"><title id="sdk-title">ZETIC.MLange SDK 계층</title><desc id="sdk-desc">Android 앱은 Kotlin API와 JNI를, iOS 앱은 Swift 인터페이스를 거쳐 공통 C++ 추론 코어를 호출하고, 코어는 다섯 개 런타임 중 하나로 추론합니다.</desc>
+<g class="node"><rect x="20" y="10" width="350" height="46" rx="6"/><text x="195.0" y="38.0">Android 앱 · Kotlin</text></g><g class="node"><rect x="390" y="10" width="350" height="46" rx="6"/><text x="565.0" y="38.0">iOS 앱 · Swift</text></g><g class="node good"><rect x="20" y="84" width="350" height="46" rx="6"/><text x="195.0" y="112.0">Kotlin API · JNI</text></g><g class="node good"><rect x="390" y="84" width="350" height="46" rx="6"/><text x="565.0" y="112.0">Swift 인터페이스</text></g><g class="node good"><rect x="20" y="158" width="720" height="46" rx="6"/><text x="380.0" y="186.0">C++ 추론 코어 · CMake</text></g><g class="node"><rect x="20" y="232" width="136" height="44" rx="6"/><text x="88.0" y="259.0">ONNX Runtime</text></g><g class="node"><rect x="166" y="232" width="136" height="44" rx="6"/><text x="234.0" y="259.0">Qualcomm QNN</text></g><g class="node"><rect x="312" y="232" width="136" height="44" rx="6"/><text x="380.0" y="259.0">TFLite</text></g><g class="node"><rect x="458" y="232" width="136" height="44" rx="6"/><text x="526.0" y="259.0">Core ML</text></g><g class="node"><rect x="604" y="232" width="136" height="44" rx="6"/><text x="672.0" y="259.0">llama.cpp</text></g><g class="edge"><path d="M195 56V84"/><path d="M565 56V84"/><path d="M195 130V158"/><path d="M565 130V158"/><path d="M88 204V232"/><path d="M234 204V232"/><path d="M380 204V232"/><path d="M526 204V232"/><path d="M672 204V232"/></g>
+</svg><figcaption><strong>SDK 계층</strong><span>색이 있는 층이 담당 범위. 하나의 C++ 코어를 두 플랫폼 인터페이스가 감쌉니다.</span></figcaption></figure><figure class="diagram"><svg viewBox="0 0 760 220" role="img" aria-labelledby="frame-title frame-desc"><title id="frame-title">카메라 프레임 버퍼 경로</title><desc id="frame-desc">수정 전에는 카메라 프레임이 JVM 힙에 저장된 뒤 네이티브 힙으로 복사되고 라이브러리마다 다시 할당됐습니다. 수정 후에는 네이티브 힙에 한 번 할당한 Direct ByteBuffer를 전처리, 추론, 시각화가 함께 쓰고 메모리 풀이 중간 버퍼를 공급합니다.</desc>
+<text class="lane-label bad" x="20" y="24">수정 전 · 프레임마다 복사와 재할당</text><g class="node"><rect x="20" y="34" width="150" height="54" rx="6"/><text x="95.0" y="66.0">Camera2 프레임</text></g><g class="node"><rect x="210" y="34" width="150" height="54" rx="6"/><text x="285.0" y="58.0">JVM 힙 버퍼</text><text class="sub" x="285.0" y="75.0">GC 대상</text></g><g class="node bad"><rect x="400" y="34" width="150" height="54" rx="6"/><text x="475.0" y="58.0">네이티브 힙 복사</text><text class="sub" x="475.0" y="75.0">JNI 경계</text></g><g class="node bad"><rect x="590" y="34" width="150" height="54" rx="6"/><text x="665.0" y="58.0">전처리·추론·시각화</text><text class="sub" x="665.0" y="75.0">라이브러리마다 재할당</text></g><g class="edge"><path d="M170 61H210"/><path d="M360 61H400"/><path d="M550 61H590"/></g><text class="lane-label good" x="20" y="136">수정 후 · 버퍼 하나를 끝까지 공유</text><g class="node"><rect x="20" y="146" width="150" height="54" rx="6"/><text x="95.0" y="178.0">Camera2 프레임</text></g><g class="node good"><rect x="210" y="146" width="150" height="54" rx="6"/><text x="285.0" y="170.0">Direct ByteBuffer</text><text class="sub" x="285.0" y="187.0">네이티브 힙 1회 할당</text></g><g class="node good"><rect x="400" y="146" width="150" height="54" rx="6"/><text x="475.0" y="170.0">전처리·추론·시각화</text><text class="sub" x="475.0" y="187.0">같은 버퍼 공유</text></g><g class="node good"><rect x="590" y="146" width="150" height="54" rx="6"/><text x="665.0" y="170.0">네이티브 메모리 풀</text><text class="sub" x="665.0" y="187.0">중간 버퍼 재사용</text></g><g class="edge"><path d="M170 173H210"/><path d="M360 173H400"/><path d="M590 173H550"/></g>
+</svg><figcaption><strong>프레임 버퍼 경로</strong><span>프레임마다 생기던 중복 할당과 복사를 모두 제거</span></figcaption></figure><figure class="diagram"><svg viewBox="0 0 760 84" role="img" aria-labelledby="bench-title bench-desc"><title id="bench-title">벤치마크 파이프라인</title><desc id="bench-desc">Python과 boto3로 테스트 패키지를 만들어 AWS Device Farm의 실기기 약 100대에 배포하고, 추론 시간과 SNR을 측정해 기기, 런타임, 칩별 보고서로 만든 뒤 기기별 런타임을 고릅니다.</desc>
+<g class="node"><rect x="10" y="14" width="130" height="56" rx="6"/><text x="75.0" y="39.0">Python · boto3</text><text class="sub" x="75.0" y="56.0">테스트 패키지 생성</text></g><g class="node good"><rect x="160" y="14" width="130" height="56" rx="6"/><text x="225.0" y="39.0">AWS Device Farm</text><text class="sub" x="225.0" y="56.0">실기기 약 100대</text></g><g class="node"><rect x="310" y="14" width="130" height="56" rx="6"/><text x="375.0" y="39.0">측정</text><text class="sub" x="375.0" y="56.0">추론 시간 · SNR</text></g><g class="node"><rect x="460" y="14" width="130" height="56" rx="6"/><text x="525.0" y="39.0">보고서</text><text class="sub" x="525.0" y="56.0">기기·런타임·칩별</text></g><g class="node"><rect x="610" y="14" width="130" height="56" rx="6"/><text x="675.0" y="39.0">런타임 선택</text><text class="sub" x="675.0" y="56.0">기기별 최적 런타임</text></g><g class="edge"><path d="M140 42H160"/><path d="M290 42H310"/><path d="M440 42H460"/><path d="M590 42H610"/></g>
+</svg><figcaption><strong>벤치마크 파이프라인</strong><span>adb로 기기 한 대씩 재던 측정을 자동화</span></figcaption></figure></div>
+</div></section>
+<section id="project-backstage" class="project-detail" aria-labelledby="heading-backstage" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-backstage">backstage.tf</h3><p>사이드 프로젝트 · 1인 개발 · 2026.04 기획, 2026.10 개발 시작 — 현재 · TF2 3D 착장·커뮤니티 서비스</p></header><div class="project-detail-body">
+<div class="detail-links"><a href="https://backstage.tf">backstage.tf</a></div>
+<dl class="project-facts">
+<div><dt>서비스</dt><dd>Steam OpenID로 계정을 연동하고 공개 TF2 인벤토리를 불러옵니다. 8,000여 개 아이템을 9개 클래스에 입혀 3D로 보고, 페인트·스타일·도발·포즈·Unusual 효과와 공식 맵 12개 배경, 조명·소품까지 조합할 수 있습니다. 완성한 착장은 게시해 투표·대결·랭킹·챌린지로 겨룹니다. 한국어와 영어를 지원합니다.</dd></div>
+<div><dt>구성</dt><dd>Kotlin·Ktor API와 PostgreSQL, Cloudflare Workers에서 도는 SvelteKit SSR 웹(BFF), Three.js 3D 스튜디오로 구성했습니다. API 계약은 OpenAPI와 JSON Schema로 관리하고 웹과 API가 같은 예제로 검증합니다. 테스트는 고정 버전 embedded PostgreSQL로 돌아 외부 DB 없이 CI에서 실행됩니다.</dd></div>
+<div><dt>3D 에셋</dt><dd>Source 엔진의 모델·텍스처·맵(MDL, VTF, BSP)을 빌드 시점에 웹용으로 변환하는 Python 파이프라인을 만들었습니다. 도구 버전과 설정을 고정하고 content hash로 결과가 재현되게 했으며, 게임 원본 파일은 저장소에 넣지 않습니다.</dd></div>
+<div><dt>맵 성능</dt><dd>2fort 맵을 조사해 보니 드로우콜은 이미 재질당 최소(541개)였고, 게임의 PVS 정보상 한 구역에서 실제로 보이는 구역은 평균 9~23%뿐이었습니다. 그래서 GPU occlusion query 대신 TF2 PVS로 보이지 않는 구역을 거르고, 보이는 것만 묶어 그리며, 소품에는 엔진의 LOD를 적용해 맵 12개를 다시 변환했습니다. 가시성 트리 변환은 맵마다 무작위 2만 점에서 기준 구현과 불일치 0건으로 검증했습니다.</dd></div>
+<div><dt>다른 플랫폼</dt><dd>Jetpack Compose Android 앱(공개 피드·계정·보관함)을 개발하고 있습니다. Windows 오버레이는 Rust·Direct2D로 만들었고, TF2 콘솔 로그를 읽어 매치 상태를 추적하며 게임 화면 위에 정보 카드를 띄웁니다. MvM 모드용 업그레이드 추천 엔진(Beam Search)도 들어 있습니다.</dd></div>
+<div><dt>인프라</dt><dd>웹은 Cloudflare Workers에서 SvelteKit SSR로 돌고, 브라우저가 API를 직접 부르지 않도록 BFF 역할을 겸합니다. API와 PostgreSQL은 노트북에 Ubuntu 24.04를 올려 만든 홈서버에서 systemd 사용자 서비스로 돕니다. 홈서버는 포트를 열지 않고 Cloudflare Tunnel로만 연결하며, Access 서비스 토큰으로 웹 Worker만 API에 닿게 했습니다. 미디어는 Cloudflare R2에서 제공합니다.</dd></div>
+<div><dt>배포·백업</dt><dd>GitHub Actions가 테스트를 통과한 빌드를 서명된 릴리스로 만들어 홈서버에 배포하고, 문제가 생기면 이전 릴리스로 롤백합니다. DB 백업도 같은 파이프라인에서 돌립니다.</dd></div>
+<div><dt>비용</dt><dd>고정 비용은 Cloudflare Workers 유료 플랜 월 5달러뿐입니다. 서버는 집에 둔 노트북이고, 그 밖의 구성 요소에는 고정 비용이 들지 않습니다.</dd></div>
+<div><dt>모니터링</dt><dd>홈서버와 개발 기기들을 한 화면에서 보려고 Rust·Tauri 2·SolidJS로 데스크톱 앱 dyhome을 만들었습니다. Tailscale로 연결된 기기마다 에이전트를 두어 CPU·메모리·서비스 상태와 터널 경로, 헬스체크를 모읍니다. SSH 무차별 대입, OOM, fd 누수, 새로 열린 포트를 감지해 알리고, 내장 SSH 터미널로 바로 접속합니다. backstage.tf API에는 운영 진단·사용자 통계 엔드포인트 계약을 정의해 연결하고, Cloudflare 트래픽 통계와 합쳐 봅니다.</dd></div>
+<div><dt>AI 활용</dt><dd>AI 코딩 에이전트(Claude Code)를 구현 파트너로 써서 혼자서도 API·웹·3D·Android·운영 도구를 함께 만들었습니다. 역할은 분명히 나눴습니다. 저는 PRD로 범위와 우선순위를 정하고, 에이전트가 조사해 온 근거를 검토해 설계를 결정하며, 결정은 ADR로 남깁니다. 에이전트는 저장소 조사와 대안 비교, 구현, 테스트, 시각 회귀 확인을 맡고 검증 결과를 기록으로 남깁니다.</dd></div>
+<div><dt>에이전트 통제</dt><dd>에이전트가 품질을 낮추는 쪽으로 문제를 풀지 못하도록 저장소의 AGENTS.md에 규칙을 적어 모든 작업에 적용합니다. 아키텍처 경계(도메인·변환·렌더링 분리), 보안(Steam 키는 서버에만, SSRF 방지), 검증 기준(기존 테스트와 임계값을 약화하지 않기, 합성 fixture를 실제 게임 검증으로 취급하지 않기)이 들어 있습니다.</dd></div>
+<div><dt>결정 사례</dt><dd>위 맵 성능 개선이 이 방식으로 진행됐습니다. 에이전트가 드로우콜과 구역별 가시 비율을 조사해 왔고, 저는 그 수치를 보고 PVS 컬링을 채택하고 GPU occlusion query와 텍스처 병합을 기각했습니다. 구현과 12개 맵 재변환은 에이전트가 진행했고, 결과는 맵마다 무작위 2만 점 비교로 확인했습니다.</dd></div>
+</dl>
+<div class="diagram-row"><figure class="diagram"><svg viewBox="0 0 760 400" role="img" aria-labelledby="infra-title infra-desc"><title id="infra-title">backstage.tf 인프라 구성도</title><desc id="infra-desc">브라우저는 Cloudflare Workers의 SvelteKit 웹과 R2 미디어에 접속합니다. Workers는 Access 서비스 토큰과 Tunnel을 거쳐 홈서버의 Ktor API를 호출하고, API는 PostgreSQL을 씁니다. GitHub Actions가 홈서버에 배포·롤백·백업을 수행하고, dyhome이 Tailscale로 상태를 수집합니다.</desc>
+<rect class="zone" x="20" y="110" width="500" height="120" rx="8"/><text class="zone-label" x="506" y="130" text-anchor="end">Cloudflare · 외부에 열린 유일한 지점</text>
+<rect class="zone" x="20" y="270" width="500" height="120" rx="8"/><text class="zone-label" x="506" y="290" text-anchor="end">홈서버 · 노트북, Ubuntu 24.04</text>
+<g class="node"><rect x="36" y="16" width="200" height="56" rx="6"/><text x="136" y="40">브라우저</text><text class="sub" x="136" y="58">SvelteKit 화면 · Three.js 3D</text></g>
+<g class="node"><rect x="36" y="142" width="200" height="64" rx="6"/><text x="136" y="170">Workers</text><text class="sub" x="136" y="188">SvelteKit SSR · BFF</text></g>
+<g class="node"><rect x="300" y="142" width="200" height="64" rx="6"/><text x="400" y="170">R2</text><text class="sub" x="400" y="188">미디어 저장·제공</text></g>
+<g class="node"><rect x="36" y="306" width="200" height="64" rx="6"/><text x="136" y="334">Kotlin · Ktor API</text><text class="sub" x="136" y="352">systemd 사용자 서비스</text></g>
+<g class="node"><rect x="300" y="306" width="200" height="64" rx="6"/><text x="400" y="342">PostgreSQL</text></g>
+<g class="node"><rect x="560" y="262" width="184" height="56" rx="6"/><text x="652" y="286">GitHub Actions</text><text class="sub" x="652" y="304">서명 릴리스 배포·롤백 · 백업</text></g>
+<g class="node"><rect x="560" y="334" width="184" height="56" rx="6"/><text x="652" y="358">dyhome</text><text class="sub" x="652" y="376">Tailscale · 상태·보안 감시</text></g>
+<g class="edge"><path d="M136 72V142"/><path d="M236 44H400V142"/><path d="M136 206V306"/><path d="M236 338H300"/><path d="M560 290H520"/><path d="M560 362H520"/></g>
+<text class="edge-label" x="146" y="100">HTTPS</text><text class="edge-label" x="410" y="100">이미지·영상</text><text class="edge-label" x="146" y="254">Access 서비스 토큰 → Tunnel</text>
+</svg><figcaption><strong>인프라 구성</strong><span>외부에 열린 곳은 Cloudflare뿐이고, 홈서버는 Tunnel 안쪽에만 있습니다.</span></figcaption></figure></div>
+<details class="project-attachments"><summary>사진·영상</summary><div class="project-attachments-content"><section class="project-media"><h4>서비스 화면</h4><div class="project-media-content"><figure class="video-card wide"><video src="images/work/backstage-studio.webm" poster="images/work/backstage-studio-poster.webp" controls muted loop playsinline preload="none" width="1280" height="800" aria-label="2fort 맵 위에서 착장을 돌려 보고 바꾸는 모델 스튜디오 영상"></video><figcaption><strong>모델 스튜디오 영상</strong><span>2fort 맵 위에서 카메라를 돌리고 착장 아이디어를 바꿔 보기</span></figcaption></figure><figure class="image-card"><a class="media-image" href="images/work/backstage-studio.webp" target="_blank" rel="noopener" aria-label="모델 스튜디오 원본 보기 (새 탭)"><img src="images/work/backstage-studio.webp" alt="2fort 맵을 배경으로 Medic에게 아이템을 입힌 모델 스튜디오 화면" loading="lazy" width="1440" height="900"></a><figcaption><strong>모델 스튜디오</strong><span>무기·코스메틱·도발·Unusual 슬롯과 8,000여 개 아이템 목록</span></figcaption></figure><figure class="image-card"><a class="media-image" href="images/work/backstage-feed.webp" target="_blank" rel="noopener" aria-label="커뮤니티 피드 원본 보기 (새 탭)"><img src="images/work/backstage-feed.webp" alt="커뮤니티 피드에 게시된 착장 목록" loading="lazy" width="1440" height="900"></a><figcaption><strong>커뮤니티 피드</strong><span>게시된 착장 보기, 매치업·대결·랭킹·챌린지</span></figcaption></figure></div></section><section class="project-media"><h4>운영 도구</h4><div class="project-media-content"><figure class="image-card"><a class="media-image" href="images/work/dyhome.webp" target="_blank" rel="noopener" aria-label="dyhome 개요 화면 원본 보기 (새 탭)"><img src="images/work/dyhome.webp" alt="dyhome 데스크톱 앱의 머신·서비스 현황 화면" loading="lazy" width="1440" height="900"></a><figcaption><strong>dyhome 개요 화면</strong><span>머신·서비스·인프라 상태 요약 (목업 데이터)</span></figcaption></figure></div></section></div></details></div></section>
+<section id="project-diggin-room" class="project-detail" aria-labelledby="heading-diggin-room" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-diggin-room">Diggin’ Room</h3><p>우아한테크코스 팀 프로젝트 · 2023 · 음악 추천 숏폼 서비스</p></header><div class="project-detail-body">
+<div class="detail-links"><a href="https://github.com/woowacourse-teams/2023-diggin-room">GitHub</a></div>
+<dl class="project-facts">
+<div><dt>서비스</dt><dd>아래로 스와이프하며 새 음악을 끝없이 탐색하는 숏폼 앱입니다. 마음에 들지 않는 음악은 옆으로 넘기고, 좋은 음악은 스크랩해 YouTube 재생목록으로 내보내며, 댓글로 감상을 나눕니다. Android 3명과 Spring 백엔드 4명이 함께한 팀 프로젝트로, 2023년 Play Store에 출시해 사용자 약 60명을 확보했습니다. 지금은 Play Store 정책 변경으로 스토어에서 내려가 있습니다.</dd></div>
+<div><dt>역할</dt><dd>초기 아이디어와 앱 전체 흐름을 기획하고, Android 아키텍처(MVVM, Repository, UI State)와 추천 알고리즘을 설계했습니다. 영상 플레이어와 페이저(RoomPager)를 직접 구현했습니다.</dd></div>
+<div><dt>추천 알고리즘</dt><dd>장르별 가중치로 사용자가 좋아할 음악을 예측합니다. 옆으로 넘긴 음악의 장르는 가중치를 낮춰 다음 추천에 반영되도록 했습니다.</dd></div>
+<div><dt>영상 재생</dt><dd>처음에는 HLS 직접 스트리밍을 검토했지만, YouTube 음악 데이터를 활용하고 개발 기간을 줄이기 위해 WebView와 IFrame API를 선택했습니다. JavaScript로 로딩·재생·일시정지를 제어하고, 로딩 상태를 Kotlin 인터페이스로 넘겨 앱에서 캐싱과 재생을 제어했습니다.</dd></div>
+<div><dt>의존성 관리</dt><dd>객체 수가 늘어나며 수동 의존 관계 관리가 복잡해졌습니다. Reflection으로 생성자를 찾아 객체를 주입하는 자동 DI를 만들고, Singleton·Qualifier·Lifecycle 어노테이션과 초기 관계를 표현하는 Kotlin DSL을 지원했습니다.</dd></div>
+<div><dt>테스트</dt><dd>ViewModel과 Domain 계층에 단위 테스트를 작성했습니다.</dd></div>
+<div><dt>추천 로직 분리</dt><dd>Spring Service 안에 들어 있던 추천 알고리즘은 팀 전체가 공유하는 도메인 로직이라 분리가 필요하다고 봤습니다. 회의에서는 일정 문제로 미뤄졌지만, Repository를 참조하는 도메인 서비스 RoomRecommender를 직접 구현해 <a href="https://github.com/woowacourse-teams/2023-diggin-room/pull/380">백엔드 PR</a>을 보냈고, 동작하는 코드를 근거로 설득해 반영했습니다.</dd></div>
+<div><dt>실행 결과 기록</dt><dd>네트워크 요청과 도메인 로직의 성공·실패를 확인하기 위해 Kotlin Result를 감싼 LogResult를 만들었습니다. 설정한 채널에 따라 콘솔이나 Firebase로 결과를 자동 기록합니다.</dd></div>
+<div><dt>규모</dt><dd>팀 저장소의 PR 222건 가운데 43건을 직접 작성했고 모두 머지됐습니다. 저장소는 GitHub 스타 40개를 받았습니다.</dd></div>
 </dl>
 <details class="project-attachments">
 <summary>사진·영상</summary>
@@ -68,19 +161,19 @@
 <figure class="image-card"><a class="media-image" href="articles/images/portfolio/ioc.png" target="_blank" rel="noopener" aria-label="추천 로직 분리 원본 보기 (새 탭)"><img src="articles/images/portfolio/ioc.png" alt="추천 알고리즘의 의존성 분리" loading="lazy" width="720" height="402"></a><figcaption><strong>추천 로직 분리</strong><span>Repository를 참조하는 도메인 서비스로 추천 로직 분리</span></figcaption></figure>
 </div></section>
 </div>
-</details>
-</div></section>
-<section id="project-roompager" class="project-detail" aria-labelledby="heading-roompager" tabindex="-1">
-<header class="project-detail-heading"><h3 id="heading-roompager">RoomPager</h3><p>Android 4방향 리사이클링 페이저</p></header>
-<div class="project-detail-body">
-<div class="detail-links"><a href="https://github.com/DYGames/RoomPager">GitHub ↗</a><a href="article.html?article=Android%EC%97%90%EC%84%9C%204%EB%B0%A9%ED%96%A5%20%EC%9E%AC%ED%99%9C%EC%9A%A9%20%EA%B0%80%EB%8A%A5%ED%95%9C%20%ED%8E%98%EC%9D%B4%EC%A7%95%20%EB%B7%B0%20%EB%A7%8C%EB%93%A4%EA%B8%B0%20%2B%20Youtube%20WebView%20%EC%9E%AC%EC%83%9D.md">개발기 ↗</a></div>
+</details></div></section>
+<section id="project-roompager" class="project-detail" aria-labelledby="heading-roompager" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-roompager">RoomPager</h3><p>오픈소스 · 2023 · Android 4방향 리사이클링 페이저</p></header><div class="project-detail-body">
+<div class="detail-links"><a href="https://github.com/DYGames/RoomPager">GitHub</a><a href="article.html?article=Android%EC%97%90%EC%84%9C%204%EB%B0%A9%ED%96%A5%20%EC%9E%AC%ED%99%9C%EC%9A%A9%20%EA%B0%80%EB%8A%A5%ED%95%9C%20%ED%8E%98%EC%9D%B4%EC%A7%95%20%EB%B7%B0%20%EB%A7%8C%EB%93%A4%EA%B8%B0%20%2B%20Youtube%20WebView%20%EC%9E%AC%EC%83%9D.md">개발기</a></div>
 <dl class="project-facts">
-<div><dt>요구사항</dt><dd>Diggin’ Room에서 세로 방향의 영상 탐색과 가로 방향의 싫어요 동작을 함께 지원해야 했습니다. 양 축으로 이전·다음 영상을 일관되게 보여주면서 플레이어를 재사용하는 커스텀 뷰를 개발했습니다.</dd></div>
-<div><dt>입력·상태</dt><dd>스크롤 임계값에 따라 이전·현재·다음 상태를 결정했습니다. 터치가 끝나면 콘텐츠 인덱스와 재사용 위치를 갱신하고, 현재 플레이어로 스크롤해 재생하도록 했습니다. 뷰 재배치로 생기는 스크롤 위치 오차도 보정했습니다.</dd></div>
-<div><dt>공통 인터페이스</dt><dd>ScrollView와 HorizontalScrollView를 같은 방식으로 제어하기 위해 ScrollPager 인터페이스를 만들었습니다. 방향별 스크롤·위치 계산을 각 구현체에 두고, RoomPager에서는 공통 인터페이스를 통해 호출했습니다.</dd></div>
-<div><dt>로딩 축소</dt><dd>초기에는 3×3 배치의 플레이어 9개를 로딩해 네트워크 요청과 뷰 작업이 많았습니다. 페이징 방향에 따라 뷰를 재배치하는 방식으로 바꿔 동시에 로딩하는 뷰를 3개로 줄였습니다.</dd></div>
-<div><dt>라이브러리화</dt><dd>RecyclerView와 유사한 Adapter·ViewHolder 사용 방식을 제공했습니다. Diggin’ Room에 적용한 뒤 오픈소스 라이브러리로 분리하고 Maven에 배포했습니다.</dd></div>
+<div><dt>요구사항</dt><dd>Diggin’ Room은 세로로 음악을 탐색하고 가로로 “싫어요”를 하는 4방향 제스처가 필요했습니다. ScrollView를 중첩하는 방식은 WebView가 터치 이벤트를 가로채 쓸 수 없었고, WebView 캐싱과 뷰 재활용 상태도 복잡해 커스텀 뷰를 만들었습니다.</dd></div>
+<div><dt>구조</dt><dd>RoomPager 안에 세로 스크롤(VerticalScrollPager), 그 안에 가로 스크롤(HorizontalScrollPager), 그 안에 재활용 영역(RoomRecycler)과 플레이어(RoomPlayer)가 들어가는 계층 구조입니다. 두 스크롤 뷰를 같은 방식으로 다루기 위해 ScrollPager 인터페이스로 공통 동작을 추상화했습니다.</dd></div>
+<div><dt>입력·상태</dt><dd>스크롤 임계값으로 이전·현재·다음 상태를 정하고, 터치가 끝나면 콘텐츠 인덱스와 재사용 위치를 갱신한 뒤 현재 플레이어로 스크롤해 재생합니다. 뷰 재배치로 생기는 스크롤 위치 오차도 보정했습니다.</dd></div>
+<div><dt>로딩 축소</dt><dd>처음에는 3×3 배치로 플레이어 9개에 영상을 미리 로딩해 네트워크 요청과 뷰 작업이 많았습니다. 페이징 방향에 따라 뷰 위치를 바꿔 재활용하도록 바꿔 동시에 로딩하는 뷰를 3개로 줄였습니다.</dd></div>
+<div><dt>라이브러리 API</dt><dd>RecyclerView처럼 Adapter와 ViewHolder를 구현해 씁니다. createViewHolder, getItemCount, 스크롤 후 재생 제어를 위한 onRecycle, 다음 데이터를 불러오는 onLoadNextRoom을 제공합니다. JitPack으로 배포했습니다(v1.0.3, GitHub 스타 17개).</dd></div>
 </dl>
+<div class="diagram-row"><figure class="diagram"><svg viewBox="0 0 760 290" role="img" aria-labelledby="pager-title pager-desc"><title id="pager-title">RoomPager 뷰 재활용</title><desc id="pager-desc">수정 전에는 3×3으로 배치한 플레이어 9개에 모두 영상을 미리 로딩했습니다. 수정 후에는 이전, 현재, 다음 세 개의 뷰만 로딩하고 페이징 방향에 맞춰 위치를 바꿔 재활용합니다.</desc>
+<text class="lane-label bad" x="80" y="24">수정 전 · 플레이어 9개 동시 로딩</text><rect class="cell on bad" x="80" y="40" width="64" height="64" rx="5"/><text class="cell-text" x="112" y="77">로딩</text><rect class="cell on bad" x="154" y="40" width="64" height="64" rx="5"/><text class="cell-text" x="186" y="77">로딩</text><rect class="cell on bad" x="228" y="40" width="64" height="64" rx="5"/><text class="cell-text" x="260" y="77">로딩</text><rect class="cell on bad" x="80" y="114" width="64" height="64" rx="5"/><text class="cell-text" x="112" y="151">로딩</text><rect class="cell on bad" x="154" y="114" width="64" height="64" rx="5"/><text class="cell-text" x="186" y="151">로딩</text><rect class="cell on bad" x="228" y="114" width="64" height="64" rx="5"/><text class="cell-text" x="260" y="151">로딩</text><rect class="cell on bad" x="80" y="188" width="64" height="64" rx="5"/><text class="cell-text" x="112" y="225">로딩</text><rect class="cell on bad" x="154" y="188" width="64" height="64" rx="5"/><text class="cell-text" x="186" y="225">로딩</text><rect class="cell on bad" x="228" y="188" width="64" height="64" rx="5"/><text class="cell-text" x="260" y="225">로딩</text><text class="lane-label good" x="460" y="24">수정 후 · 3개만 로딩해 재활용</text><rect class="cell" x="460" y="40" width="64" height="64" rx="5"/><rect class="cell on" x="534" y="40" width="64" height="64" rx="5"/><text class="cell-text" x="566" y="77">이전</text><rect class="cell" x="608" y="40" width="64" height="64" rx="5"/><rect class="cell" x="460" y="114" width="64" height="64" rx="5"/><rect class="cell on" x="534" y="114" width="64" height="64" rx="5"/><text class="cell-text" x="566" y="151">현재</text><rect class="cell" x="608" y="114" width="64" height="64" rx="5"/><rect class="cell" x="460" y="188" width="64" height="64" rx="5"/><rect class="cell on" x="534" y="188" width="64" height="64" rx="5"/><text class="cell-text" x="566" y="225">다음</text><rect class="cell" x="608" y="188" width="64" height="64" rx="5"/><g class="edge"><path d="M330 150H430"/></g><text class="edge-label" x="380" y="140" text-anchor="middle">9 → 3</text><text class="edge-label" x="571" y="282" text-anchor="middle">가로로 넘길 때는 같은 3개를 가로축으로 재배치</text>
+</svg><figcaption><strong>뷰 재활용</strong><span>페이징 방향에 따라 뷰 위치를 바꿔 동시에 로딩하는 뷰를 줄임</span></figcaption></figure></div>
 <details class="project-attachments">
 <summary>사진·영상</summary>
 <div class="project-attachments-content">
@@ -88,25 +181,27 @@
 <figure class="image-card"><a class="media-image" href="articles/images/portfolio/scrollpager.png" target="_blank" rel="noopener" aria-label="ScrollPager 인터페이스 원본 보기 (새 탭)"><img src="articles/images/portfolio/scrollpager.png" alt="ScrollPager 인터페이스와 구현 클래스" loading="lazy" width="720" height="871"></a><figcaption><strong>ScrollPager 인터페이스</strong><span>가로·세로 스크롤의 상태와 동작을 공통 인터페이스로 정의</span></figcaption></figure>
 </div></section>
 </div>
-</details>
-</div></section>
-<section id="project-army-personnel" class="project-detail" aria-labelledby="heading-army-personnel" tabindex="-1">
-<header class="project-detail-heading"><h3 id="heading-army-personnel">장군인사관리체계</h3><p>레거시 프로그램 재개발</p></header>
-<div class="project-detail-body">
+</details></div></section>
+</div>
+</section>
+<section id="earlier-work" class="portfolio-details"><h2>이전 작업</h2>
+<div class="project-details-list">
+<section id="project-army-personnel" class="project-detail" aria-labelledby="heading-army-personnel" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-army-personnel">장군인사관리체계 외 1건</h3><p>육군본부 SW 개발병 · 2020.01 — 2021.08 · 레거시 프로그램 재개발</p></header><div class="project-detail-body">
+
 <dl class="project-facts">
-<div><dt>배경·역할</dt><dd>육군본부 SW 개발병으로 근무하며 장군인사관리체계 재개발을 담당했습니다. 기존 Visual Basic 프로그램의 호환성 문제에 대응하기 위해 C# WinForms로 옮겼습니다.</dd></div>
-<div><dt>기존 기능 유지</dt><dd>문서와 인수자가 없는 환경에서 Visual Basic 코드와 화면 동작을 분석했습니다. 기존 업무 로직과 화면을 유지하면서 Oracle DB·Excel 연동을 다시 구현하고, 실시간 투표를 위해 DB 폴링을 적용했습니다.</dd></div>
-<div><dt>문서 출력</dt><dd>기존 언어에서 제공하던 인쇄 기능을 대체해야 했습니다. 문서 양식을 뷰로 정의하고 화면과 프린터 양쪽에 렌더링하는 기능을 구현했습니다.</dd></div>
+<div><dt>배경·역할</dt><dd>육군본부 SW 개발병으로 근무하며 군 업무 프로그램을 유지보수했습니다. 그중 장군인사관리체계와 장군디지털심사체계, 두 레거시 프로그램을 호환성 문제 때문에 Visual Basic에서 C# WinForms로 재개발했습니다.</dd></div>
+<div><dt>기존 기능 유지</dt><dd>문서도 인수자도 없는 상태였습니다. Visual Basic을 익혀 코드와 화면 동작을 분석하고, C# WinForms에서 비슷하게 동작하는 컴포넌트를 찾아 기존과 똑같이 동작하도록 옮겼습니다. 옮기면서 고칠 수 있는 부분은 조금씩 정리했습니다.</dd></div>
+<div><dt>연동</dt><dd>기존 업무 로직과 화면을 유지하면서 Oracle DB와 Excel 연동을 다시 구현하고, 실시간 투표를 위해 DB 폴링을 적용했습니다.</dd></div>
+<div><dt>문서 출력</dt><dd>Visual Basic이 제공하던 프린터 출력 기능이 C#에는 없었습니다. 문서 양식을 뷰로 정의하고, 같은 양식을 화면과 프린터 양쪽에 렌더링하는 기능을 직접 만들었습니다.</dd></div>
+<div><dt>적용</dt><dd>유관 부서와 함께 테스트한 뒤 실제 업무 체계에 적용했습니다.</dd></div>
 </dl>
 </div></section>
-<section id="project-tab-share" class="project-detail" aria-labelledby="heading-tab-share" tabindex="-1">
-<header class="project-detail-heading"><h3 id="heading-tab-share">Tab-share</h3><p>웹 기타 악보 편집기</p></header>
-<div class="project-detail-body">
-<div class="detail-links"><a href="https://github.com/DYGames/tab-share">GitHub ↗</a></div>
+<section id="project-tab-share" class="project-detail" aria-labelledby="heading-tab-share" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-tab-share">Tab-share</h3><p>개인 프로젝트 · 2021 · 웹 기타 악보 편집기</p></header><div class="project-detail-body">
+<div class="detail-links"><a href="https://github.com/DYGames/tab-share">GitHub</a></div>
 <dl class="project-facts">
-<div><dt>목적</dt><dd>기타 악보를 웹에서 편집하고 재생하는 서비스를 개발했습니다. 악보를 저장하는 데이터 형식과 화면에 표시하는 방식, 음원 재생을 직접 연결했습니다.</dd></div>
-<div><dt>데이터·편집</dt><dd>음표·쉼표·박자·음·프렛·줄 정보를 표현하는 .tab 포맷을 정의했습니다. HTML Canvas로 해당 데이터를 악보로 표시하고 수정할 수 있도록 구현했습니다.</dd></div>
-<div><dt>재생</dt><dd>SoundFont를 사용해 악보를 여러 음색으로 재생할 수 있도록 했습니다. React로 웹 UI를 구성했습니다.</dd></div>
+<div><dt>목적</dt><dd>기타 악보(Tab)를 웹에서 편집하고 재생하며 공유하는 서비스입니다. 악보를 저장하는 데이터 형식부터 화면 표시, 음원 재생까지 직접 연결했습니다.</dd></div>
+<div><dt>파일 형식</dt><dd>악보를 디지털로 표현하기 위해 .tab 포맷을 정의했습니다. 한 줄이 음표 하나 또는 마디선이고, 첫 값은 종류(음표·마디), 두 번째 값은 길이(온음표부터 16분음표와 쉼표까지 10단계), 이어지는 값은 6개 줄 각각의 프렛(0~25) 또는 치지 않음·뮤트 표시입니다.</dd></div>
+<div><dt>편집·재생</dt><dd>HTML Canvas로 이 데이터를 Tab 악보로 그려 편집할 수 있게 하고, SoundFont로 여러 음색을 골라 재생합니다. UI는 React로 만들었습니다.</dd></div>
 </dl>
 <details class="project-attachments">
 <summary>사진·영상</summary>
@@ -115,21 +210,20 @@
 <figure class="embed-card"><iframe src="https://www.youtube.com/embed/cOPHI_Lp0rA" title="Tab-share 시연" loading="lazy" allowfullscreen></iframe><figcaption><strong>Tab-share 시연</strong><span>악보 편집과 재생</span></figcaption></figure>
 </div></section>
 </div>
-</details>
-</div></section>
+</details></div></section>
 <section id="project-doplex" class="project-detail" aria-labelledby="heading-doplex" tabindex="-1">
-<header class="project-detail-heading"><h3 id="heading-doplex">Doplex</h3><p>Kinect 기반 어린이용 미니게임</p></header>
+<header class="project-detail-heading"><h3 id="heading-doplex">Doplex</h3><p>아몽 소프트웨어 현장실습 · 2019.06 — 2019.12 · Kinect 기반 어린이용 미니게임</p></header>
 <div class="project-detail-body">
 <dl class="project-facts">
-<div><dt>현장·역할</dt><dd>아몽 소프트웨어 인턴으로 키즈카페·박람회에 설치되는 어린이용 게임을 개발했습니다. 투사된 영상에 볼풀 공을 던지는 방식으로, Kinect 센서 값을 게임 입력에 연결했습니다.</dd></div>
-<div><dt>게임 개발</dt><dd>어린이 사용자를 고려해 게임 주제·난이도·UI를 구성하고 Unity로 여러 미니게임을 제작했습니다. 전국 키즈카페의 센서·게임 설치와 유지보수도 수행했습니다.</dd></div>
+<div><dt>현장·역할</dt><dd>아몽 소프트웨어에서 6개월간 현장실습 인턴으로 키즈카페·박람회에 설치되는 어린이용 게임을 개발했습니다. 투사된 영상에 볼풀 공을 던지는 방식으로, Kinect 센서 값을 게임 입력에 연결했습니다.</dd></div>
+<div><dt>게임 개발</dt><dd>어린이 사용자를 고려해 게임 주제·난이도·UI를 구성하고 Unity로 여러 미니게임을 제작했습니다. 키즈카페 3곳 이상에 센서와 게임을 직접 설치하고 유지보수했습니다.</dd></div>
 <div><dt>배포·운영</dt><dd>게임 파일 복제에 대응하기 위해 설치 기기의 MAC 주소를 확인하는 인증 기능을 만들었습니다. 여러 설치 장소에 업데이트를 제공할 수 있도록 실행 시 버전을 확인하고 자동으로 패치하는 기능을 구현했습니다.</dd></div>
 </dl>
 </div></section>
 <section id="project-lotisberry" class="project-detail" aria-labelledby="heading-lotisberry" tabindex="-1">
 <header class="project-detail-heading"><h3 id="heading-lotisberry">LotisBerry</h3><p>3D 타워 디펜스 게임</p></header>
 <div class="project-detail-body">
-<div class="detail-links"><a href="https://github.com/DYGames/LotisBerry">GitHub ↗</a></div>
+<div class="detail-links"><a href="https://github.com/DYGames/LotisBerry">GitHub</a></div>
 <dl class="project-facts">
 <div><dt>역할·결과</dt><dd>과일나무를 지키는 3D 타워 디펜스 게임입니다. 팀장으로 초기 기획과 프로그래밍을 주도했고, UI·게임 규칙·타일링·타워 설치·플레이어 이동·시점 전환을 구현했습니다. 2017년 우송대학교 KWC 은상을 수상했습니다.</dd></div>
 <div><dt>게임 로직</dt><dd>타일 구조에 따라 타워를 배치하고, NavMesh로 적의 이동 경로와 타겟 우선순위를 결정했습니다. 마우스 방향에 따라 플레이어의 총구가 회전하도록 구현했습니다.</dd></div>
@@ -140,33 +234,51 @@
 <summary>사진·영상</summary>
 <div class="project-attachments-content">
 <section class="project-media"><h4>구현 자료 · 시연</h4><div class="project-media-content">
-<figure class="embed-card"><iframe src="https://www.youtube.com/embed/feGyPshVzlU" title="LotisBerry 시연" loading="lazy" allowfullscreen></iframe><figcaption><strong>LotisBerry 시연</strong><span>타워 배치와 전투</span></figcaption></figure>
+<figure class="image-card"><a class="media-image" href="images/work/lotisberry-top.webp" target="_blank" rel="noopener" aria-label="쿼터뷰 타워 배치 원본 보기 (새 탭)"><img src="images/work/lotisberry-top.webp" alt="쿼터뷰에서 타일 위에 타워를 배치하는 화면" loading="lazy" width="600" height="338"></a><figcaption><strong>쿼터뷰 타워 배치</strong><span>타일 구조 위에 타워를 설치</span></figcaption></figure><figure class="image-card"><a class="media-image" href="images/work/lotisberry-fps.webp" target="_blank" rel="noopener" aria-label="플레이어 시점 전투 원본 보기 (새 탭)"><img src="images/work/lotisberry-fps.webp" alt="플레이어 시점으로 전환해 적을 조준하는 화면" loading="lazy" width="600" height="338"></a><figcaption><strong>플레이어 시점 전투</strong><span>시점 전환 후 직접 조준</span></figcaption></figure><figure class="embed-card"><iframe src="https://www.youtube.com/embed/feGyPshVzlU" title="LotisBerry 시연" loading="lazy" allowfullscreen></iframe><figcaption><strong>LotisBerry 시연</strong><span>타워 배치와 전투</span></figcaption></figure>
 </div></section>
 </div>
 </details>
 </div></section>
-<section id="project-directx-engine" class="project-detail" aria-labelledby="heading-directx-engine" tabindex="-1">
-<header class="project-detail-heading"><h3 id="heading-directx-engine">DirectX 2D Game Engine</h3><p>DirectX 9 기반 게임 엔진</p></header>
-<div class="project-detail-body">
-<div class="detail-links"><a href="https://github.com/DYGames/SkillOlympic_Medieval">GitHub ↗</a></div>
+<section id="project-directx-engine" class="project-detail" aria-labelledby="heading-directx-engine" tabindex="-1"><header class="project-detail-heading"><h3 id="heading-directx-engine">DirectX 2D Game Engine</h3><p>2016 · 전국기능경기대회 동메달 · C++·DirectX 9</p></header><div class="project-detail-body">
+<div class="detail-links"><a href="https://github.com/DYGames/SkillOlympic_Medieval">GitHub</a></div>
 <dl class="project-facts">
-<div><dt>제작 목적</dt><dd>전국기능경기대회에서 주어진 기획에 맞는 게임을 빠르게 구현하기 위해 만든 C++·DirectX 9 프레임워크입니다. Cocos2d-x 엔진 구조를 분석해 필요한 구성요소를 정리했습니다.</dd></div>
-<div><dt>오브젝트 구조</dt><dd>게임 오브젝트를 트리로 관리하고 부모의 Transform이 자식에게 적용되도록 행렬을 합성했습니다. Scene 단위의 화면 전환과 오브젝트 구성을 지원했습니다.</dd></div>
-<div><dt>엔진 기능</dt><dd>2D Sprite 렌더링·애니메이션·입력·물리·충돌 처리를 구현했습니다. 이 프레임워크로 게임을 제작해 2016년 전국기능경기대회 게임개발직종에서 입상했습니다.</dd></div>
+<div><dt>제작 목적</dt><dd>전국기능경기대회 게임개발직종에서 주어진 기획에 맞는 게임을 짧은 시간 안에 만들기 위해 준비한 C++·DirectX 9 프레임워크입니다. Cocos2d-x 엔진 구조를 분석해 필요한 구성요소를 정했습니다.</dd></div>
+<div><dt>오브젝트 구조</dt><dd>게임 오브젝트를 트리로 관리합니다. 각 오브젝트의 변환 행렬은 자신의 위치·회전·크기로 만든 행렬에 부모의 행렬을 곱해 구하므로, 부모를 움직이면 자식이 함께 움직입니다.</dd></div>
+<div><dt>엔진 기능</dt><dd>Scene 단위 화면 전환, 2D 스프라이트 렌더링·애니메이션, 입력, 2D 물리·충돌을 구현했습니다.</dd></div>
+<div><dt>결과</dt><dd>이 프레임워크로 대회 기획에 맞는 게임을 만들어 2016년 전국기능경기대회 게임개발직종 동메달을 받았습니다.</dd></div>
 </dl>
-</div></section>
+<pre class="code"><code>D3DXMATRIX getMatrix()
+{
+    D3DXMATRIX mat;
+    D3DXMatrixIdentity(&amp;mat);
+    D3DXMatrixTransformation2D(&amp;mat, nullptr, NULL, &amp;_scale, nullptr, _rotation, &amp;_position);
+    if (_parent)
+        mat *= _parent-&gt;getMatrix();
+    return mat;
+}</code></pre></div></section>
 <section id="project-sushimasen" class="project-detail" aria-labelledby="heading-sushimasen" tabindex="-1">
 <header class="project-detail-heading"><h3 id="heading-sushimasen">Sushimasen</h3><p>초밥 가게 운영 게임</p></header>
 <div class="project-detail-body">
-<div class="detail-links"><a href="https://github.com/DYGames/Sushimasen">GitHub ↗</a></div>
+<div class="detail-links"><a href="https://github.com/DYGames/Sushimasen">GitHub</a></div>
 <dl class="project-facts">
 <div><dt>역할·결과</dt><dd>C++·Cocos2d-x 기반 초밥 가게 운영 게임입니다. 팀장·리드 프로그래머로 게임 전반의 기능을 관리하고 구현했습니다. 2015년 교내 게임제작대회 금상을 수상했습니다.</dd></div>
 <div><dt>게임 규칙</dt><dd>조리와 서빙 화면을 나눴습니다. 조합법에 따라 주문한 요리를 만들고, 제작 횟수에 따라 새로운 조합법을 해금했습니다. 서빙이 늦어지면 평판이 낮아지는 규칙을 구현했습니다.</dd></div>
 <div><dt>상태 관리</dt><dd>여러 화면에서 사용하는 시간·금액 등의 데이터를 Singleton으로 관리했습니다.</dd></div>
 </dl>
 </div></section>
-<a class="project-source" href="articles/portfolio.md">개발 기록 원문 ↗</a></div>
+<section id="project-small-tools" class="project-detail" aria-labelledby="heading-small-tools" tabindex="-1">
+<header class="project-detail-heading"><h3 id="heading-small-tools">작은 도구들</h3><p>개인 작업 · 2017 — 2018</p></header>
+<div class="project-detail-body">
+<dl class="project-facts">
+<div><dt>유튜브 가사창</dt><dd>크롬 창 제목에서 곡명과 가수를 구별하고, 알송 가사 서버에서 가사를 가져와 항상 위에 떠 있는 창으로 보여 주는 C# WinForms 프로그램입니다. <a href="https://github.com/DYGames/YoutubeLyric">GitHub</a></dd></div>
+<div><dt>카카오톡 분석기</dt><dd>카카오톡에서 내보낸 대화 텍스트를 읽어 대화한 시간대, 많이 말한 사람 같은 통계를 보여 주는 C++ 프로그램입니다. <a href="https://github.com/DYGames/Kakaotalkanalyze">GitHub</a></dd></div>
+</dl>
+</div></section>
+</div>
 </section></main>
-<footer class="site-footer container"><span>김도엽 · DYGames</span><div><a href="https://github.com/DYGames">GitHub ↗</a><a href="mailto:dygames34@gmail.com">Email ↗</a></div></footer>
+<footer class="site-footer container">
+<span>김도엽 · Android 개발자</span>
+<div><a href="mailto:dygames34@gmail.com">Email</a><a href="https://github.com/DYGames">GitHub</a><a class="pdf-action" href="print.html">이력서 PDF</a><a class="pdf-action" href="print-portfolio.html">포트폴리오 PDF</a></div>
+</footer>
 </body>
 </html>

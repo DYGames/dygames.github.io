@@ -20,7 +20,7 @@ async function check() {
         document: {querySelector: id => elements[id], querySelectorAll: () => filters, createElement: element},
         fetch: async () => ({ok: true, json: async () => data})
     });
-    vm.runInContext(fs.readFileSync('js/index.js', 'utf8'), context);
+    vm.runInContext(fs.readFileSync('js/articles.js', 'utf8'), context);
     await new Promise(setImmediate);
     assert.equal(elements['#article-list'].children.length, data.data.length);
     for (const article of data.data) {
@@ -69,22 +69,22 @@ async function check() {
     main.listeners['md-render'](renderEvent);
     assert.equal(highlights, 1, 'Nested render events must not re-highlight code');
     assert.ok(!fs.readFileSync('js/article.js', 'utf8').includes('MutationObserver'));
-    for (const file of ['about.html', 'resume.html']) {
+    for (const file of ['index.html']) {
         assert.doesNotMatch(fs.readFileSync(file, 'utf8'), /md-block|<details|js\/article\.js/);
     }
     const portfolio = fs.readFileSync('portfolio.html', 'utf8');
     assert.doesNotMatch(portfolio, /md-block|md-block\.verou|highlight\.js/);
-    assert.equal((portfolio.match(/class="project-detail"/g) || []).length, 11);
+    assert.equal((portfolio.match(/class="project-detail"/g) || []).length, 14);
     assert.doesNotMatch(portfolio, /<details[^>]+class="project-detail"|js\/article\.js/);
     const attachments = [...portfolio.matchAll(/<details class="project-attachments"([^>]*)>([\s\S]*?)<\/details>/g)];
-    assert.equal(attachments.length, 4);
+    assert.equal(attachments.length, 5);
     for (const [, attributes, body] of attachments) {
         assert.doesNotMatch(attributes, /\bopen\b/);
         assert.match(body, /<summary>사진·영상<\/summary>/);
         assert.match(body, /<figure/);
     }
     const cards = [...portfolio.matchAll(/<a class="project-card" href="#([^"]+)">([\s\S]*?)<\/a>/g)];
-    assert.equal(cards.length, 8);
+    assert.equal(cards.length, 7);
     for (const [, id, body] of cards) {
         assert.ok(portfolio.includes(`id="${id}"`), `Missing detail: ${id}`);
         assert.ok(!body.includes('<a '), 'Card links must not contain nested links');
@@ -92,7 +92,15 @@ async function check() {
         const section = portfolio.match(new RegExp(`<section id="${id}"[\\s\\S]*?<h3[^>]*>(.*?)<\\/h3>`));
         assert.equal(section[1], name);
     }
-    assert.equal((portfolio.match(/preload="none"/g) || []).length, 3);
+    assert.equal((portfolio.match(/preload="none"/g) || []).length, 4);
+    // The portfolio PDF is assembled from these sections, and the resume must stay consistent with them.
+    const printPortfolio = fs.readFileSync('print-portfolio.html', 'utf8');
+    for (const id of printPortfolio.match(/data-projects="([^"]+)"/)[1].split(' ')) {
+        assert.ok(portfolio.includes(`id="project-${id}"`), `Missing print project: ${id}`);
+    }
+    for (const file of ['index.html', 'print.html', 'portfolio.html']) {
+        assert.doesNotMatch(fs.readFileSync(file, 'utf8'), /010-\d{4}-\d{4}|직접 구현하고, 기존 데이터|커밋 \d+개/, `${file}: stale or private content`);
+    }
     assert.equal((portfolio.match(/<iframe[^>]+loading="lazy"/g) || []).length, 2);
     for (const article of data.data) {
         const encoded = `?article=${encodeURIComponent(article.title)}`;
@@ -102,7 +110,7 @@ async function check() {
     for (const invalid of ['', '?article=%', '?article=../resume.md', '?article=%2Ftest.md', '?article=x.html', '?article=x%00.md']) {
         assert.equal(articleContext.getArticleFilename(invalid), null);
     }
-    for (const file of ['index.html', 'about.html', 'resume.html', 'portfolio.html', 'article.html']) {
+    for (const file of ['index.html', 'portfolio.html', 'articles.html', 'article.html']) {
         const html = fs.readFileSync(file, 'utf8');
         assert.equal((html.match(/aria-current="page"/g) || []).length, 1);
         assert.ok(!html.includes('>Music<'));
@@ -112,7 +120,7 @@ async function check() {
         }
     }
     context.fetch = async () => { throw new Error('offline'); };
-    vm.runInContext(fs.readFileSync('js/index.js', 'utf8'), vm.createContext({...context}));
+    vm.runInContext(fs.readFileSync('js/articles.js', 'utf8'), vm.createContext({...context}));
     await new Promise(setImmediate);
     assert.match(elements['#article-status'].textContent, /불러오지 못했습니다/);
     console.log('Passed: navigation, content links, categories, search, empty/error states, and legacy article URLs.');

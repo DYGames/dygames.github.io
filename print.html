@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김도엽 · Android 개발자 이력서</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/print.css">
+<script src="js/print.js" defer></script>
+</head>
+<body class="print-document resume-document">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<div class="print-tools container">
+<a href="index.html">← 이력</a>
+<p>A4 2쪽 이력서입니다. 인쇄 창에서 ‘PDF로 저장’을 선택하고 머리글·바닥글을 꺼 주세요.</p>
+<button id="print-button" type="button" disabled>PDF 저장 / 인쇄</button>
+<p id="print-status" role="status">문서를 준비하고 있습니다.</p>
+</div>
+<main id="main" class="container resume">
+<header class="resume-head">
+<div>
+<h1>김도엽</h1>
+<p class="lead">SDK와 네이티브 계층을 다루는 Android 개발자</p>
+</div>
+<p class="resume-contact"><span id="print-tel" hidden></span><a href="mailto:dygames34@gmail.com">dygames34@gmail.com</a><a href="https://github.com/DYGames">github.com/DYGames</a><a href="https://dygames.github.io">dygames.github.io</a></p>
+</header>
+<ul class="resume-summary">
+<li>당근에서 Feature Flag SDK의 초기화 경합을 단독으로 해결해 <strong>Exposure 정상 응답률을 평균 80%에서 99%로</strong> 개선, 앱 전체 사용자에게 배포.</li>
+<li>ZETIC.ai에서 C++ 온디바이스 AI 추론 라이브러리를 JNI·Swift로 Android·iOS SDK에 연결하고, <strong>실기기 약 100대 벤치마크를 자동화</strong>.</li>
+<li>앱 화면(Compose)부터 SDK, JNI·C++까지 계층을 가리지 않고 문제를 추적. 오픈소스 RoomPager 배포, GDG Korea Android 발표.</li>
+</ul>
+<section>
+<h2>경력</h2>
+<article class="job">
+<header><h3>당근 <span>모바일실 Android 팀 · Android Developer Intern</span></h3><p class="meta">2026.01 — 2026.04</p></header>
+<p class="chips"><span>Kotlin</span><span>Coroutines·Flow</span><span>Jetpack Compose</span><span>Hilt</span><span>Retrofit</span><span>Multi-Module</span><span>JNI</span><span>A/B Test</span></p>
+<div class="work">
+<h4>Feature Flag SDK 내재화 <span>단독 담당 · 전체 사용자 배포</span></h4>
+<ul>
+<li class="result">Exposure 정상 응답률 평균 80% → 99%. 오픈소스 Unleash Android SDK를 포크해 내재화.</li>
+<li>A/B 테스트에서 SDK 초기화 완료 콜백과 플래그 조회 스레드 사이의 Race Condition을 해소하고, 초기화 실패 시 과도하게 길던 지수 백오프 재시도 대기를 수정.</li>
+<li>Repository·EventDispatcher로 책임을 나눈 레이어드 아키텍처로 전면 리팩터링.</li>
+<li>기존 SDK 저장 데이터를 자동 마이그레이션해 무중단 교체. 특정 사용자에게 플래그 값을 강제 지정하는 기능 추가.</li>
+</ul>
+</div>
+<div class="work">
+<h4>설정 화면 개편 <span>TechSpec 작성 · Phase 1·2 출시</span></h4>
+<ul>
+<li class="result">하위 메뉴 10개 이상의 설정 화면을 Jetpack Compose로 개편해 A/B 테스트 단계 배포 후 전체 롤아웃.</li>
+<li>TechSpec을 작성해 팀 리뷰를 받고 두 단계로 나눠 출시. Material 3 기반 디자인 시스템의 Radio 컴포넌트 구현.</li>
+<li>설정 항목 정의를 Kotlin DSL로 바꿔 도메인 로직을 개선. 일본 서비스 홈 화면에서 2개 모듈에 중복된 로직을 공통으로 추출.</li>
+</ul>
+</div>
+<div class="work">
+<h4>QR 코드 인식률 개선 <span>온디바이스 AI</span></h4>
+<ul>
+<li>CNN·SR 모델을 조합한 온디바이스 AI 파이프라인을 설계하고, JNI 구간의 경합과 메모리 누수를 해소.</li>
+</ul>
+</div>
+</article>
+<article class="job">
+<header><h3>ZETIC.ai <span>Software Engineer · 정규직</span></h3><p class="meta">2024.06 — 2025.12</p></header>
+<p class="chips"><span>Kotlin</span><span>Java</span><span>C++</span><span>JNI</span><span>CMake</span><span>Gradle</span><span>Swift</span><span>Camera2</span><span>Python</span><span>GitHub Actions</span></p>
+<p class="context">4명 규모 온디바이스 AI 스타트업의 초기 개발자. 대표와 둘이서 전 제품 개발을 시작했고 모바일 SDK를 가장 깊게 담당.</p>
+<div class="work">
+<h4>ZETIC.MLange <span>Android·iOS 온디바이스 AI 추론 SDK</span></h4>
+<ul>
+<li class="result">C++ 추론 라이브러리를 JNI·Swift 인터페이스로 감싸 Android·iOS SDK로 제공, 5개 런타임 지원.</li>
+<li>ONNX Runtime, Qualcomm QNN, TFLite, Apple Core ML, llama.cpp를 Gradle·CMake로 빌드해 연결. 넘겨받은 초기 구조를 계층과 책임을 나눠 확장.</li>
+<li>GC 관리 객체와 네이티브 객체의 수명을 비동기 호출까지 포함해 일치시키고 래핑 과정의 메모리 누수를 관리.</li>
+<li>모델 파일은 Play Asset Delivery로, 런타임은 Play Feature Delivery로 SoC에 맞는 라이브러리만 받도록 분할 서빙. 이를 자동 구성하는 Gradle Plugin을 SDK 사용자에게 제공.</li>
+<li>GitHub Actions로 SDK 빌드·테스트 자동화.</li>
+</ul>
+</div>
+<div class="work">
+<h4>기기 벤치마크 자동화 <span>AWS Device Farm</span></h4>
+<ul>
+<li class="result">adb로 기기 한 대씩 수동 측정하던 추론 성능 측정을 Android·iOS 실기기 약 100대로 자동화.</li>
+<li>Python·boto3로 테스트 패키지를 생성·배포하고 추론 시간과 SNR을 기기·런타임·칩 종류별 보고서로 정리해 런타임 선택의 근거로 사용.</li>
+</ul>
+</div>
+<div class="work">
+<h4>데모 앱·성능 최적화 <span>Play Store · App Store 배포</span></h4>
+<ul>
+<li class="result">YOLOv8 실시간 객체 탐지에서 프레임마다 생기던 중복 할당·복사를 모두 제거.</li>
+<li>카메라 프레임이 JVM 힙과 네이티브 힙 사이에서 복사되는 문제를 찾아 Direct ByteBuffer 공유와 네이티브 메모리 풀로 해결.</li>
+<li>YOLOv8·YAMNet·Face Detection·Whisper·LLaMA의 전후처리(Tokenizer, Mel-spectrogram, NMS)와 카메라·마이크 입력, 시각화 구현.</li>
+</ul>
+</div>
+</article>
+<article class="job minor">
+<header><h3>육군본부 <span>SW 개발병</span></h3><p class="meta">2020.01 — 2021.08</p></header>
+<ul><li>문서·인수자가 없는 레거시 업무 프로그램 2건을 Visual Basic에서 C# WinForms로 재개발. 유관 부서와 테스트 후 실제 체계에 적용.</li></ul>
+</article>
+<article class="job minor">
+<header><h3>아몽 소프트웨어 <span>현장실습 인턴</span></h3><p class="meta">2019.06 — 2019.12</p></header>
+<ul><li>Unity·Kinect 기반 어린이용 미니게임을 개발해 키즈카페 3곳 이상에 설치·유지보수.</li></ul>
+</article>
+</section>
+<section>
+<h2>프로젝트</h2>
+<article class="job">
+<header><h3>backstage.tf <span>TF2 3D 착장·커뮤니티 서비스 · 사이드 프로젝트 · 1인 개발</span></h3><p class="meta">2026.04 기획 · 2026.10 개발 — 현재</p></header>
+<p class="chips"><span>Kotlin·Ktor</span><span>PostgreSQL</span><span>Jetpack Compose</span><span>SvelteKit</span><span>Three.js</span><span>Cloudflare</span><span>GitHub Actions</span></p>
+<ul>
+<li class="result">Steam 인벤토리를 연동해 TF2 아이템 8,000여 개를 게임 맵 위에서 3D로 입혀 보는 서비스를 기획·개발·운영.</li>
+<li>웹은 Cloudflare Workers, API·DB는 직접 구축한 홈서버에 두고 Tunnel로만 연결. GitHub Actions로 서명 릴리스 배포·롤백·백업. 고정 운영비 월 5달러. Android 앱 개발 중.</li>
+<li>AI 코딩 에이전트(Claude Code)를 구현 파트너로 활용. 범위·설계 결정은 직접 내려 ADR로 남기고 조사·구현·검증을 위임. 테스트·임계값 약화를 금지하는 저장소 규칙으로 품질 통제.</li>
+</ul>
+</article>
+<article class="job">
+<header><h3>Diggin’ Room <span>음악 추천 숏폼 서비스 · 우아한테크코스 팀 프로젝트(Android 3, 백엔드 4)</span></h3><p class="meta">2023</p></header>
+<ul>
+<li>앱 기획, MVVM 아키텍처, 추천 알고리즘 설계. Hilt와 유사한 자동 DI를 직접 구현해 적용하고 ViewModel·Domain 테스트 작성.</li>
+<li>Play Store 출시, 사용자 약 60명. 팀 PR 222건 중 43건 작성. 백엔드 추천 로직의 도메인 계층 분리를 직접 구현한 PR(#380)로 설득해 반영.</li>
+</ul>
+</article>
+<article class="job">
+<header><h3>RoomPager <span>Android 4방향 리사이클링 페이저 · 오픈소스</span></h3><p class="meta">2023</p></header>
+<ul>
+<li>숏폼 영상용 커스텀 뷰 라이브러리. 동시에 로딩하는 뷰를 9개에서 3개로 줄이고 JitPack으로 배포(github.com/DYGames/RoomPager, 스타 17개).</li>
+</ul>
+</article>
+</section>
+<section>
+<h2>기술</h2>
+<dl class="resume-skills">
+<div><dt>Android</dt><dd>Kotlin, Java, Coroutines·Flow, Jetpack Compose, Hilt, Retrofit, AAC, Multi-Module, Custom View, MVVM</dd></div>
+<div><dt>SDK·네이티브</dt><dd>C, C++, JNI, CMake, Gradle Plugin, Swift, ONNX Runtime, Qualcomm QNN, TFLite, Core ML, llama.cpp</dd></div>
+<div><dt>테스트·운영</dt><dd>JUnit, MockK, Robolectric, GitHub Actions, AWS Device Farm, Linux, Shell Script</dd></div>
+<div><dt>AI 도구</dt><dd>Claude Code 기반 에이전트 개발, ADR·AGENTS.md로 결정과 검증 기준 관리</dd></div>
+</dl>
+</section>
+<section>
+<h2>교육 · 발표 · 수상</h2>
+<ul class="resume-rows">
+<li><span class="meta">2023.02 — 2023.11</span><span><strong>우아한테크코스 Android 5기</strong> · Kotlin·Android·객체지향 설계·테스트, 코드 리뷰와 페어 프로그래밍</span></li>
+<li><span class="meta">2018.03 — 2024.08</span><span><strong>국민대학교 소프트웨어학부</strong> 졸업 · 학점 3.56 / 4.5</span></li>
+<li><span class="meta">2025.03</span><span><strong>GDG Korea Android Super Init v6 발표</strong> · “신입 안드로이드 개발자의 AI 스타트업 생존기 (+ Native C++ Code를 Android에서 사용해보기)”, 청중 약 50명</span></li>
+<li><span class="meta">2022.11</span><span><strong>국민대 웹 동아리 WINK 강의</strong> · 클린 아키텍처와 Android Jetpack을 이용한 MVVM 구현</span></li>
+<li><span class="meta">2022.07 — 2024.01</span><span><strong>전국기능경기대회 게임개발직종 대비 강의</strong> · 고등학교 3곳, C#·Unity</span></li>
+<li><span class="meta">2016.09</span><span><strong>전국기능경기대회 게임개발직종 동메달</strong> · 직접 만든 C++·DirectX 9 2D 엔진으로 출전</span></li>
+</ul>
+</section>
+</main>
+</body>
+</html>
