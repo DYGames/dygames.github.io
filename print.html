@@ -71,8 +71,8 @@
 <div class="work">
 <h4>ZETIC.MLange <span>Android·iOS 온디바이스 AI 추론 SDK</span></h4>
 <ul>
-<li class="result">C++ 추론 라이브러리를 JNI·Swift 인터페이스로 감싸 Android·iOS SDK로 제공, 5개 런타임 지원.</li>
-<li>ONNX Runtime, Qualcomm QNN, TFLite, Apple Core ML, llama.cpp를 Gradle·CMake로 빌드해 연결. 넘겨받은 초기 구조를 계층과 책임을 나눠 확장.</li>
+<li class="result">C++ 추론 라이브러리를 JNI·Swift 인터페이스로 감싸 Android·iOS SDK로 제공, 여러 런타임 지원.</li>
+<li>ONNX Runtime, Qualcomm QNN, TFLite, Apple Core ML, llama.cpp 등을 Gradle·CMake로 빌드해 연결. 넘겨받은 초기 구조를 계층과 책임을 나눠 확장.</li>
 <li>GC와 네이티브 메모리의 관리 차이를 고려해 JNI·Swift 래퍼에서 객체 생성·해제를 관리하고 메모리 누수를 방지.</li>
 <li>모델 파일은 Play Asset Delivery로, 런타임은 Play Feature Delivery로 SoC에 맞는 라이브러리만 받도록 분할 서빙. 이를 자동 구성하는 Gradle Plugin을 SDK 사용자에게 제공.</li>
 <li>GitHub Actions로 SDK 빌드·테스트 자동화.</li>

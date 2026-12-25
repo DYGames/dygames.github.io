@@ -64,7 +64,7 @@
 <li>온디바이스 AI로 QR 코드 인식률을 개선하는 프로젝트에서 CNN·SR 모델을 조합한 AI 파이프라인을 설계하고, JNI 구간의 경합과 메모리 누수를 해소했습니다.</li>
 </ul><p class="stack">Kotlin · Coroutines·Flow · Jetpack Compose · Hilt · Retrofit · Multi-Module · JNI · A/B Test</p><a class="experience-link" href="portfolio.html#project-karrot-sdk">프로젝트 상세</a></article>
 <article><p class="meta">2024.06 — 2025.12</p><h3>ZETIC.ai <span>Software Engineer · 정규직</span></h3><ul class="experience-list">
-<li><strong>C++ 추론 라이브러리를 JNI·Swift 인터페이스로 감싸 Android·iOS SDK로 만들었습니다.</strong> ONNX Runtime, Qualcomm QNN, TFLite, Apple Core ML, llama.cpp 5개 런타임을 Gradle·CMake로 빌드해 연결했고, 넘겨받은 초기 구조를 유지보수하며 계층과 책임을 나눠 확장했습니다. GC와 네이티브 메모리의 관리 차이를 고려해 JNI·Swift 래퍼에서 객체 생성·해제를 관리하고 메모리 누수를 방지했습니다.</li>
+<li><strong>C++ 추론 라이브러리를 JNI·Swift 인터페이스로 감싸 Android·iOS SDK로 만들었습니다.</strong> ONNX Runtime, Qualcomm QNN, TFLite, Apple Core ML, llama.cpp 등 여러 런타임을 Gradle·CMake로 빌드해 연결했고, 넘겨받은 초기 구조를 유지보수하며 계층과 책임을 나눠 확장했습니다. GC와 네이티브 메모리의 관리 차이를 고려해 JNI·Swift 래퍼에서 객체 생성·해제를 관리하고 메모리 누수를 방지했습니다.</li>
 <li>모델 파일은 Play Asset Delivery로, 런타임은 Play Feature Delivery로 나눠 기기의 SoC에 맞는 라이브러리만 받도록 서빙했습니다. SDK를 쓰는 앱이 이 구성을 직접 하지 않도록 자동으로 설정하는 Gradle Plugin을 만들었고, GitHub Actions로 빌드와 테스트를 자동화했습니다.</li>
 <li><strong>기기 한 대에서 adb로 수동 측정하던 추론 성능 벤치마크를 AWS Device Farm의 Android·iOS 기기 약 100대로 자동화했습니다.</strong> 추론 시간과 SNR을 기기·런타임·칩 종류별 보고서로 만들어, 기기마다 쓸 런타임을 고르는 근거로 썼습니다.</li>
 <li>YOLOv8 실시간 카메라 객체 탐지 데모에서 카메라 프레임이 JVM 힙에서 네이티브 힙으로 복사되고 여러 라이브러리를 거치며 메모리가 낭비되는 문제를 찾았습니다. Direct ByteBuffer로 한 번 할당한 버퍼를 추론부터 시각화까지 함께 쓰게 하고 네이티브 메모리 풀을 구현해, 프레임마다 생기던 중복 할당과 복사를 모두 없앴습니다.</li>
