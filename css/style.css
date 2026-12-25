@@ -182,7 +182,8 @@ a.project-card:hover h2 { color:var(--accent); }
 .project-attachments > summary { padding:12px 0; font-size:.875rem; color:var(--muted); }
 .project-attachments > summary:hover { color:var(--ink); }
 .project-attachments-content { padding-bottom:12px; }
-.project-media h4 { margin:12px 0 10px; font-size:.9375rem; }
+.project-after-launch { margin-top:20px; border-top:1px dashed var(--line); padding-top:4px; }
+.project-media h4,.project-after-launch h4 { margin:12px 0 10px; font-size:.9375rem; }
 .project-videos { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; align-items:start; }
 .project-detail figure { margin:0; min-width:0; }
 .project-videos video { display:block; width:100%; height:auto; aspect-ratio:316/692; object-fit:contain; background:#1c1e1b; border-radius:6px; }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>김도엽 · Android 개발자 이력</title>
-<meta name="description" content="SDK와 네이티브 계층을 다루는 Android 개발자 김도엽의 이력. 당근 Feature Flag SDK, ZETIC.ai 온디바이스 AI 추론 라이브러리, RoomPager 오픈소스.">
+<meta name="description" content="C++와 Android를 잇는 온디바이스 AI·SDK 개발자 김도엽의 이력. ZETIC.ai 온디바이스 AI 추론 SDK, 당근 Feature Flag SDK, RoomPager 오픈소스.">
 <meta name="author" content="김도엽">
 <meta name="theme-color" content="#f6f4ee">
 <link rel="canonical" href="https://dygames.github.io/">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="김도엽 · Android 개발자">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="김도엽 · Android 개발자">
-<meta property="og:description" content="SDK와 네이티브 계층을 다루는 Android 개발자 김도엽의 이력, 프로젝트, 글.">
+<meta property="og:description" content="C++와 Android를 잇는 온디바이스 AI·SDK 개발자 김도엽의 이력, 프로젝트, 글.">
 <meta property="og:url" content="https://dygames.github.io/">
 <meta property="og:image" content="https://dygames.github.io/images/og.png">
 <meta property="og:image:width" content="1200">
@@ -43,9 +43,9 @@
 <section class="about-hero">
 <div>
 <h1>김도엽</h1>
-<p class="lead">SDK와 네이티브 계층을 다루는 Android 개발자</p>
-<p class="bio">당근에서 Feature Flag SDK의 초기화 경합을 단독으로 해결해 Exposure 정상 응답률을 평균 80%에서 99%로 올렸고, 설정 화면을 Jetpack Compose로 개편했습니다. 그 전에는 ZETIC.ai에서 C++ 온디바이스 AI 추론 라이브러리를 JNI·Swift로 Android·iOS SDK에 연결했습니다.</p>
-<p class="bio">앱 화면부터 그 아래의 SDK, JNI와 C++까지 내려가며 문제를 찾는 일을 좋아합니다. 2015년 게임 개발로 프로그래밍을 시작해 직접 만든 DirectX 2D 엔진으로 전국기능경기대회 동메달을 받았습니다.</p>
+<p class="lead">C++와 Android를 잇는 <strong>온디바이스 AI·SDK</strong> 개발자</p>
+<p class="bio">ZETIC.ai에서 C++ 추론 라이브러리를 JNI·Swift로 감싸 Android·iOS 온디바이스 AI SDK로 만들고, 실기기 약 100대로 성능 벤치마크를 자동화했습니다. 당근에서는 Feature Flag SDK의 초기화 경합을 해결해 Exposure 정상 응답률을 평균 80%에서 99%로 개선하고 전체 사용자에게 배포했습니다.</p>
+<p class="bio">앱 화면부터 그 아래의 SDK, JNI와 C++까지 내려가며 문제를 찾는 일을 좋아합니다.</p>
 </div>
 <dl class="glance">
 <div><dt>주력</dt><dd>Android · Kotlin · Compose</dd></div>
@@ -58,14 +58,13 @@
 <section class="split-section"><h2>경력</h2><div class="timeline">
 <article><p class="meta">2026.01 — 2026.04</p><h3>당근 <span>모바일실 Android 팀 · Android Developer Intern</span></h3><ul class="experience-list">
 <li><strong>Feature Flag SDK 내재화를 단독으로 맡아 Exposure 정상 응답률을 평균 80%에서 99%로 올리고, 당근 앱 전체 사용자에게 배포했습니다.</strong> A/B 테스트에서 SDK 초기화 완료 콜백과 플래그 조회 스레드 사이에 Race Condition이 있어 잘못된 값이 반환됐고, 초기화에 실패하면 지수 백오프 재시도 때문에 대기 시간이 지나치게 길어지는 문제가 있었습니다.</li>
-<li>오픈소스 Unleash Android SDK를 포크해 내재화하면서 초기화 전 요청 처리와 재시도 로직을 고치고, 이후 유지보수가 쉽도록 Repository·EventDispatcher로 책임을 나눈 레이어드 구조로 리팩터링했습니다. 기존 SDK가 저장한 데이터는 자동으로 마이그레이션하고, 특정 사용자에게 플래그 값을 강제로 지정하는 기능을 추가했습니다.</li>
+<li>오픈소스 Unleash Android SDK를 포크해 내재화하면서 초기화 전 요청 처리와 재시도 로직을 고치고, Data·Domain 모듈을 가진 레이어드 아키텍처로 전면 리팩터링했습니다. 기존 SDK가 저장한 데이터는 자동으로 마이그레이션하고, 특정 사용자에게 플래그 값을 강제로 지정하는 기능을 추가했습니다.</li>
 <li>설정 화면 개편의 TechSpec을 써서 팀 리뷰를 받고 두 단계로 나눠 모두 출시했습니다. Material 3 기반 디자인 시스템으로 10개가 넘는 하위 메뉴와 Radio 컴포넌트를 Jetpack Compose로 만들었고, A/B 테스트로 배포 비율을 단계적으로 올려 전체 롤아웃했습니다. 설정 항목 정의는 Kotlin DSL로 바꿨습니다.</li>
 <li>일본 서비스 홈 화면의 버튼을 옮기는 작업에서, 2개 모듈에 중복돼 있던 로직을 공통으로 추출해 다른 화면에서도 다시 쓸 수 있게 했습니다.</li>
 <li>온디바이스 AI로 QR 코드 인식률을 개선하는 프로젝트에서 CNN·SR 모델을 조합한 AI 파이프라인을 설계하고, JNI 구간의 경합과 메모리 누수를 해소했습니다.</li>
 </ul><p class="stack">Kotlin · Coroutines·Flow · Jetpack Compose · Hilt · Retrofit · Multi-Module · JNI · A/B Test</p><a class="experience-link" href="portfolio.html#project-karrot-sdk">프로젝트 상세</a></article>
 <article><p class="meta">2024.06 — 2025.12</p><h3>ZETIC.ai <span>Software Engineer · 정규직</span></h3><ul class="experience-list">
-<li>4명 규모 온디바이스 AI 스타트업의 초기 개발자로, 처음에는 대표와 둘이서 모든 제품을 개발했습니다. 그중 Android·iOS SDK와 데모 앱 등 모바일 쪽을 가장 깊게 맡았습니다.</li>
-<li><strong>C++ 추론 라이브러리를 JNI·Swift 인터페이스로 감싸 Android·iOS SDK로 만들었습니다.</strong> ONNX Runtime, Qualcomm QNN, TFLite, Apple Core ML, llama.cpp 5개 런타임을 Gradle·CMake로 빌드해 연결했고, 넘겨받은 초기 구조를 유지보수하며 계층과 책임을 나눠 확장했습니다. GC가 관리하는 객체와 네이티브 객체의 수명을 맞추고 누수를 관리했습니다.</li>
+<li><strong>C++ 추론 라이브러리를 JNI·Swift 인터페이스로 감싸 Android·iOS SDK로 만들었습니다.</strong> ONNX Runtime, Qualcomm QNN, TFLite, Apple Core ML, llama.cpp 5개 런타임을 Gradle·CMake로 빌드해 연결했고, 넘겨받은 초기 구조를 유지보수하며 계층과 책임을 나눠 확장했습니다. GC와 네이티브 메모리의 관리 차이를 고려해 JNI·Swift 래퍼에서 객체 생성·해제를 관리하고 메모리 누수를 방지했습니다.</li>
 <li>모델 파일은 Play Asset Delivery로, 런타임은 Play Feature Delivery로 나눠 기기의 SoC에 맞는 라이브러리만 받도록 서빙했습니다. SDK를 쓰는 앱이 이 구성을 직접 하지 않도록 자동으로 설정하는 Gradle Plugin을 만들었고, GitHub Actions로 빌드와 테스트를 자동화했습니다.</li>
 <li><strong>기기 한 대에서 adb로 수동 측정하던 추론 성능 벤치마크를 AWS Device Farm의 Android·iOS 기기 약 100대로 자동화했습니다.</strong> 추론 시간과 SNR을 기기·런타임·칩 종류별 보고서로 만들어, 기기마다 쓸 런타임을 고르는 근거로 썼습니다.</li>
 <li>YOLOv8 실시간 카메라 객체 탐지 데모에서 카메라 프레임이 JVM 힙에서 네이티브 힙으로 복사되고 여러 라이브러리를 거치며 메모리가 낭비되는 문제를 찾았습니다. Direct ByteBuffer로 한 번 할당한 버퍼를 추론부터 시각화까지 함께 쓰게 하고 네이티브 메모리 풀을 구현해, 프레임마다 생기던 중복 할당과 복사를 모두 없앴습니다.</li>
@@ -89,7 +88,9 @@
 <article><p class="meta">2026.04 기획 · 2026.10 개발 — 현재 · 사이드 프로젝트 · 1인 개발</p><h3><a href="https://backstage.tf">backstage.tf</a> <span>TF2 3D 착장·커뮤니티 서비스</span></h3><ul class="experience-list">
 <li>Steam 계정을 연동해 인벤토리를 불러오고, TF2 아이템 8,000여 개를 9개 클래스에 입혀 실제 게임 맵 위에서 3D로 확인하고 공유하는 서비스입니다. 기획부터 개발, 배포, 운영까지 혼자 맡고 있습니다.</li>
 <li>Kotlin·Ktor API와 PostgreSQL, SvelteKit 웹, Three.js 3D 스튜디오로 만들었고 Jetpack Compose Android 앱을 개발하고 있습니다. 맵은 게임의 PVS 데이터로 보이지 않는 구역을 걸러 그리는 양을 줄였습니다.</li>
+<li><strong>TF2 위에 띄우는 Windows 오버레이를 Rust로 만들었습니다.</strong> 게임 콘솔 로그를 읽어 매치 상태와 팀 조합을 추적하고, 클래스·무기 추천과 상대 조합 상성을 Direct2D 인게임 카드로 보여 줍니다. 메모리 읽기나 DLL 주입 없이 동작하며, Tauri 메인 창에서 경기 기록과 MvM 업그레이드 순서를 확인합니다.</li>
 <li>웹은 Cloudflare Workers에, API와 DB는 직접 구축한 홈서버에 두고 Cloudflare Tunnel로만 연결합니다. GitHub Actions로 서명된 릴리스를 배포·롤백하며, 고정 운영비는 월 5달러입니다.</li>
+<li><strong>출시한 뒤에는 숏폼으로 알리고, 댓글과 지표를 보며 고칩니다.</strong> 틱톡 댓글로 받은 제보를 하루 안에 반영했고, 에이전트가 정리한 통계에서 가입 완료가 0건인 것을 보고 Steam 로그인 오류를 고쳤습니다. 불량 메모리로 DB가 깨졌을 때는 에이전트와 원인을 추적해 복구하고 백업까지 복원해 확인했습니다.</li>
 <li><strong>AI 코딩 에이전트를 구현 파트너로 씁니다.</strong> 범위와 설계 결정은 제가 내려 ADR로 남기고, 에이전트에게는 조사·구현·검증을 맡깁니다. 테스트와 임계값을 약화하지 못하게 하는 규칙을 저장소에 두어 품질을 통제합니다.</li>
 </ul><a class="experience-link" href="portfolio.html#project-backstage">프로젝트 상세 · 인프라 구성 · AI 활용 방식</a></article>
 <article><p class="meta">2023 · 우아한테크코스 팀 프로젝트 · Android 3명, 백엔드 4명</p><h3><a href="portfolio.html#project-diggin-room">Diggin’ Room</a> <span>음악 추천 숏폼 서비스</span></h3><ul class="experience-list">

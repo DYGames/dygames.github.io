@@ -68,6 +68,10 @@ async function check({projects, ok = true, tel = null}) {
     // The static resume must not carry the phone number or web-only navigation.
     const html = fs.readFileSync('print.html', 'utf8');
     assert.doesNotMatch(html, /010-\d{4}-\d{4}|experience-link/);
+    const compact = fs.readFileSync('print-compact.html', 'utf8');
+    assert.match(html, /href="print-compact\.html"/);
+    assert.match(compact, /resume-compact/);
+    assert.doesNotMatch(compact, /class="chips"|<h2>기술<\/h2>/);
     console.log('Passed: resume readiness and phone injection, portfolio assembly, and load failures.');
 })().catch(error => {
     console.error(error);

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김도엽 · 이력서 (짧은 버전)</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/print.css">
+<script src="js/print.js" defer></script>
+</head>
+<body class="print-document resume-document resume-compact">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<div class="print-tools container">
+<a href="index.html">← 이력</a>
+<p>짧은 버전 · 인쇄 창에서 ‘PDF로 저장’을 선택하고 머리글·바닥글을 꺼 주세요.</p>
+<p>버전: <a href="print.html">자세한 버전</a> · <a href="print-compact.html" aria-current="page">짧은 버전</a></p>
+<button id="print-button" type="button" disabled>PDF 저장 / 인쇄</button>
+<p id="print-status" role="status">문서를 준비하고 있습니다.</p>
+</div>
+<main id="main" class="container resume">
+<header class="resume-head">
+<div>
+<h1>김도엽</h1>
+<p class="lead">C++와 Android를 잇는 <strong>온디바이스 AI·SDK</strong> 개발자</p>
+</div>
+<p class="resume-contact"><span id="print-tel" hidden></span><a href="mailto:dygames34@gmail.com">dygames34@gmail.com</a><a href="https://github.com/DYGames">github.com/DYGames</a><a href="https://dygames.github.io">dygames.github.io</a></p>
+</header>
+<ul class="resume-summary">
+<li>C++ 추론 라이브러리를 Android·iOS SDK로 만들고, 앱 화면부터 JNI·C++까지 내려가며 문제를 해결합니다.</li>
+</ul>
+<section>
+<h2>경력</h2>
+<article class="job">
+<header><h3>당근 <span>모바일실 Android 팀 · Android Developer Intern</span></h3><p class="meta">2026.01 — 2026.04</p></header>
+<div class="work">
+<h4>Feature Flag SDK 내재화 <span>단독 담당 · 전체 사용자 배포</span></h4>
+<ul>
+<li class="result">Unleash Android SDK 내재화 중 초기화 경합과 실패 재시도 지연을 해결해 Exposure 정상 응답률을 평균 80%에서 99%로 개선하고 전체 사용자에게 배포.</li>
+<li>Data·Domain 모듈 기반 레이어드 아키텍처로 개편하고 기존 저장 데이터를 자동 마이그레이션해 무중단 전환.</li>
+</ul>
+</div>
+<div class="work">
+<h4>설정 화면 개편 <span>TechSpec 작성 · 단계 배포</span></h4>
+<ul>
+<li>하위 메뉴 10개 이상의 설정을 Compose·Material 3로 개편해 A/B 단계 배포 후 전체 롤아웃. Kotlin DSL로 설정 정의를 개선하고 두 모듈의 중복 로직을 통합.</li>
+</ul>
+</div>
+<div class="work">
+<h4>QR 온디바이스 파이프라인 안정화</h4>
+<ul>
+<li>CNN·SR 추론 파이프라인을 설계하고 JNI 경합과 메모리 누수를 해결.</li>
+</ul>
+</div>
+</article>
+<article class="job">
+<header><h3>ZETIC.ai <span>Software Engineer · 정규직</span></h3><p class="meta">2024.06 — 2025.12</p></header>
+<div class="work">
+<h4>ZETIC.MLange <span>Android·iOS 온디바이스 AI 추론 SDK</span></h4>
+<ul>
+<li class="result">C++ 추론 라이브러리를 JNI·Swift로 Android·iOS SDK에 연결하고 ONNX Runtime, QNN, TFLite, Core ML, llama.cpp 5개 런타임을 지원.</li>
+<li>GC와 네이티브 메모리의 관리 차이를 고려해 JNI·Swift 래퍼에서 객체 생성·해제를 관리하고 메모리 누수를 방지.</li>
+<li>Play Asset·Feature Delivery와 Gradle Plugin으로 기기의 SoC에 맞는 모델·런타임만 전달하도록 자동화.</li>
+</ul>
+</div>
+<div class="work">
+<h4>기기 벤치마크 자동화 <span>AWS Device Farm</span></h4>
+<ul>
+<li class="result">Python·boto3로 adb 수동 측정을 Android·iOS 실기기 약 100대에서 자동화하고, 추론 시간·SNR을 기기별 런타임 선택에 활용.</li>
+</ul>
+</div>
+<div class="work">
+<h4>데모 앱·성능 최적화 <span>Play Store · App Store 배포</span></h4>
+<ul>
+<li>YOLOv8 카메라 추론에서 Direct ByteBuffer 공유와 네이티브 메모리 풀로 프레임별 중복 할당·복사를 제거.</li>
+</ul>
+</div>
+</article>
+<article class="job minor">
+<header><h3>육군본부 <span>SW 개발병</span></h3><p class="meta">2020.01 — 2021.08</p></header>
+<ul><li>레거시 업무 프로그램 2건을 Visual Basic에서 C# WinForms로 재개발해 실제 체계에 적용.</li></ul>
+</article>
+</section>
+<section>
+<h2>프로젝트</h2>
+<article class="job">
+<header><h3>backstage.tf <span>TF2 3D 착장·커뮤니티 서비스 · 1인 개발</span></h3><p class="meta">2026.04 기획 · 2026.10 개발 — 현재</p></header>
+<ul>
+<li class="result">TF2 아이템 8,000여 개를 3D로 입혀 보는 서비스를 1인 기획·개발·출시·운영하고 마케팅까지 주도.</li>
+<li>AI 코딩 에이전트와 Kotlin·Ktor, SvelteKit·Three.js로 제품을 구축하고 Cloudflare·홈서버 배포·롤백·백업을 자동화해 월 5달러로 운영.</li>
+</ul>
+</article>
+<article class="job">
+<header><h3>Diggin’ Room <span>음악 추천 숏폼 서비스 · 우아한테크코스 팀 프로젝트</span></h3><p class="meta">2023</p></header>
+<ul><li>앱·추천 알고리즘을 설계하고 Hilt 유사 자동 DI를 구현해 Play Store에 출시, 사용자 약 60명.</li></ul>
+</article>
+<article class="job">
+<header><h3>RoomPager <span>Android 4방향 리사이클링 페이저 · 오픈소스</span></h3><p class="meta">2023</p></header>
+<ul><li>동시에 로딩하는 뷰를 9개에서 3개로 줄인 숏폼 영상용 커스텀 뷰 라이브러리를 JitPack으로 배포(스타 17개).</li></ul>
+</article>
+</section>
+<section>
+<h2>교육 · 발표 · 수상</h2>
+<ul class="resume-rows">
+<li><span class="meta">2023</span><span><strong>우아한테크코스 Android 5기</strong></span></li>
+<li><span class="meta">2018.03 — 2024.08</span><span><strong>국민대학교 소프트웨어학부</strong> 졸업 · 학점 3.56 / 4.5</span></li>
+<li><span class="meta">2025.03</span><span><strong>GDG Korea Android Super Init v6 발표</strong> · Android·Native C++ 개발 경험</span></li>
+<li><span class="meta">2016.09</span><span><strong>전국기능경기대회 게임개발직종 동메달</strong> · C++·DirectX 9</span></li>
+</ul>
+</section>
+</main>
+</body>
+</html>

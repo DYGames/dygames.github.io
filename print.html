@@ -18,7 +18,8 @@
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 <div class="print-tools container">
 <a href="index.html">← 이력</a>
-<p>A4 2쪽 이력서입니다. 인쇄 창에서 ‘PDF로 저장’을 선택하고 머리글·바닥글을 꺼 주세요.</p>
+<p>자세한 버전 · 인쇄 창에서 ‘PDF로 저장’을 선택하고 머리글·바닥글을 꺼 주세요.</p>
+<p>버전: <a href="print.html" aria-current="page">자세한 버전</a> · <a href="print-compact.html">짧은 버전</a></p>
 <button id="print-button" type="button" disabled>PDF 저장 / 인쇄</button>
 <p id="print-status" role="status">문서를 준비하고 있습니다.</p>
 </div>
@@ -26,14 +27,14 @@
 <header class="resume-head">
 <div>
 <h1>김도엽</h1>
-<p class="lead">SDK와 네이티브 계층을 다루는 Android 개발자</p>
+<p class="lead">C++와 Android를 잇는 <strong>온디바이스 AI·SDK</strong> 개발자</p>
 </div>
 <p class="resume-contact"><span id="print-tel" hidden></span><a href="mailto:dygames34@gmail.com">dygames34@gmail.com</a><a href="https://github.com/DYGames">github.com/DYGames</a><a href="https://dygames.github.io">dygames.github.io</a></p>
 </header>
 <ul class="resume-summary">
-<li>당근에서 Feature Flag SDK의 초기화 경합을 단독으로 해결해 <strong>Exposure 정상 응답률을 평균 80%에서 99%로</strong> 개선, 앱 전체 사용자에게 배포.</li>
-<li>ZETIC.ai에서 C++ 온디바이스 AI 추론 라이브러리를 JNI·Swift로 Android·iOS SDK에 연결하고, <strong>실기기 약 100대 벤치마크를 자동화</strong>.</li>
-<li>앱 화면(Compose)부터 SDK, JNI·C++까지 계층을 가리지 않고 문제를 추적. 오픈소스 RoomPager 배포, GDG Korea Android 발표.</li>
+<li>ZETIC.ai에서 C++ 추론 라이브러리를 JNI·Swift로 감싸 <strong>Android·iOS 온디바이스 AI SDK</strong>로 제공하고, <strong>실기기 약 100대 벤치마크를 자동화</strong>.</li>
+<li>당근 Feature Flag SDK의 초기화 경합을 해결해 <strong>Exposure 정상 응답률을 평균 80%에서 99%로</strong> 개선하고 전체 사용자에게 배포.</li>
+<li>앱 화면(Compose)부터 SDK, JNI·C++까지 계층을 가리지 않고 문제를 추적.</li>
 </ul>
 <section>
 <h2>경력</h2>
@@ -45,7 +46,7 @@
 <ul>
 <li class="result">Exposure 정상 응답률 평균 80% → 99%. 오픈소스 Unleash Android SDK를 포크해 내재화.</li>
 <li>A/B 테스트에서 SDK 초기화 완료 콜백과 플래그 조회 스레드 사이의 Race Condition을 해소하고, 초기화 실패 시 과도하게 길던 지수 백오프 재시도 대기를 수정.</li>
-<li>Repository·EventDispatcher로 책임을 나눈 레이어드 아키텍처로 전면 리팩터링.</li>
+<li>Data·Domain 모듈을 갖춘 레이어드 아키텍처로 전면 리팩터링.</li>
 <li>기존 SDK 저장 데이터를 자동 마이그레이션해 무중단 교체. 특정 사용자에게 플래그 값을 강제 지정하는 기능 추가.</li>
 </ul>
 </div>
@@ -67,13 +68,12 @@
 <article class="job">
 <header><h3>ZETIC.ai <span>Software Engineer · 정규직</span></h3><p class="meta">2024.06 — 2025.12</p></header>
 <p class="chips"><span>Kotlin</span><span>Java</span><span>C++</span><span>JNI</span><span>CMake</span><span>Gradle</span><span>Swift</span><span>Camera2</span><span>Python</span><span>GitHub Actions</span></p>
-<p class="context">4명 규모 온디바이스 AI 스타트업의 초기 개발자. 대표와 둘이서 전 제품 개발을 시작했고 모바일 SDK를 가장 깊게 담당.</p>
 <div class="work">
 <h4>ZETIC.MLange <span>Android·iOS 온디바이스 AI 추론 SDK</span></h4>
 <ul>
 <li class="result">C++ 추론 라이브러리를 JNI·Swift 인터페이스로 감싸 Android·iOS SDK로 제공, 5개 런타임 지원.</li>
 <li>ONNX Runtime, Qualcomm QNN, TFLite, Apple Core ML, llama.cpp를 Gradle·CMake로 빌드해 연결. 넘겨받은 초기 구조를 계층과 책임을 나눠 확장.</li>
-<li>GC 관리 객체와 네이티브 객체의 수명을 비동기 호출까지 포함해 일치시키고 래핑 과정의 메모리 누수를 관리.</li>
+<li>GC와 네이티브 메모리의 관리 차이를 고려해 JNI·Swift 래퍼에서 객체 생성·해제를 관리하고 메모리 누수를 방지.</li>
 <li>모델 파일은 Play Asset Delivery로, 런타임은 Play Feature Delivery로 SoC에 맞는 라이브러리만 받도록 분할 서빙. 이를 자동 구성하는 Gradle Plugin을 SDK 사용자에게 제공.</li>
 <li>GitHub Actions로 SDK 빌드·테스트 자동화.</li>
 </ul>
@@ -107,10 +107,11 @@
 <h2>프로젝트</h2>
 <article class="job">
 <header><h3>backstage.tf <span>TF2 3D 착장·커뮤니티 서비스 · 사이드 프로젝트 · 1인 개발</span></h3><p class="meta">2026.04 기획 · 2026.10 개발 — 현재</p></header>
-<p class="chips"><span>Kotlin·Ktor</span><span>PostgreSQL</span><span>Jetpack Compose</span><span>SvelteKit</span><span>Three.js</span><span>Cloudflare</span><span>GitHub Actions</span></p>
+<p class="chips"><span>Kotlin·Ktor</span><span>PostgreSQL</span><span>Jetpack Compose</span><span>SvelteKit</span><span>Three.js</span><span>Cloudflare</span><span>GitHub Actions</span><span>Rust</span></p>
 <ul>
-<li class="result">Steam 인벤토리를 연동해 TF2 아이템 8,000여 개를 게임 맵 위에서 3D로 입혀 보는 서비스를 기획·개발·운영.</li>
+<li class="result">Steam 인벤토리를 연동해 TF2 아이템 8,000여 개를 게임 맵 위에서 3D로 입혀 보는 서비스를 기획·개발·출시·운영하고 마케팅까지 직접 진행.</li>
 <li>웹은 Cloudflare Workers, API·DB는 직접 구축한 홈서버에 두고 Tunnel로만 연결. GitHub Actions로 서명 릴리스 배포·롤백·백업. 고정 운영비 월 5달러. Android 앱 개발 중.</li>
+<li>Rust로 Windows TF2 오버레이 개발. 콘솔 로그로 매치 상태를 추적해 클래스·무기 추천 카드를 Direct2D로 게임 위에 표시(메모리 읽기·DLL 주입 없음).</li>
 <li>AI 코딩 에이전트(Claude Code)를 구현 파트너로 활용. 범위·설계 결정은 직접 내려 ADR로 남기고 조사·구현·검증을 위임. 테스트·임계값 약화를 금지하는 저장소 규칙으로 품질 통제.</li>
 </ul>
 </article>
@@ -127,15 +128,6 @@
 <li>숏폼 영상용 커스텀 뷰 라이브러리. 동시에 로딩하는 뷰를 9개에서 3개로 줄이고 JitPack으로 배포(github.com/DYGames/RoomPager, 스타 17개).</li>
 </ul>
 </article>
-</section>
-<section>
-<h2>기술</h2>
-<dl class="resume-skills">
-<div><dt>Android</dt><dd>Kotlin, Java, Coroutines·Flow, Jetpack Compose, Hilt, Retrofit, AAC, Multi-Module, Custom View, MVVM</dd></div>
-<div><dt>SDK·네이티브</dt><dd>C, C++, JNI, CMake, Gradle Plugin, Swift, ONNX Runtime, Qualcomm QNN, TFLite, Core ML, llama.cpp</dd></div>
-<div><dt>테스트·운영</dt><dd>JUnit, MockK, Robolectric, GitHub Actions, AWS Device Farm, Linux, Shell Script</dd></div>
-<div><dt>AI 도구</dt><dd>Claude Code 기반 에이전트 개발, ADR·AGENTS.md로 결정과 검증 기준 관리</dd></div>
-</dl>
 </section>
 <section>
 <h2>교육 · 발표 · 수상</h2>

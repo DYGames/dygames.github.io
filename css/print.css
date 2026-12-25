@@ -1,4 +1,4 @@
-/* Print documents: print.html (two-page resume) and print-portfolio.html (selected projects).
+/* Print documents: print.html, print-compact.html, and print-portfolio.html.
    On screen they show as an A4 sheet; in print they are the PDF itself. */
 .print-tools {
     padding-block:24px;
@@ -64,6 +64,11 @@
 .resume-rows { list-style:none; padding:0!important; margin-top:2.5mm!important; }
 .resume-rows li { display:grid; grid-template-columns:33mm minmax(0,1fr); gap:3mm; padding:.4mm 0; }
 
+.resume-compact .resume { font-size:9.8pt; line-height:1.48; }
+.resume-compact .resume h3 span,.resume-compact .resume .job > header .meta { font-size:8.8pt; }
+.resume-compact .resume h4 span { font-size:8.6pt; }
+.resume-compact .resume .work { break-inside:auto; }
+
 /* Portfolio: project details in a single A4 column */
 .portfolio-document .project-details-list { margin-top:2mm; }
 .portfolio-document .project-detail { display:block; padding:5mm 0 2mm; border-top:0; border-bottom:1px solid var(--line); }
@@ -79,7 +84,7 @@
 .portfolio-document .project-attachments { margin-top:2mm; border:0; background:transparent; }
 .portfolio-document .project-attachments > summary { display:none; }
 .portfolio-document .project-attachments-content { padding:0 0 2mm; }
-.portfolio-document .project-media h4 { margin:2mm 0; font-size:9pt; break-after:avoid; }
+.portfolio-document .project-media h4,.portfolio-document .project-after-launch h4 { margin:2mm 0; font-size:9pt; break-after:avoid; }
 .portfolio-document .project-media-content { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4mm; align-items:start; }
 .portfolio-document .project-detail figure { break-inside:avoid; }
 .portfolio-document .media-image { padding:0; background:transparent; }
