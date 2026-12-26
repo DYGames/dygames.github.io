@@ -33,7 +33,7 @@
 
 /* Resume. Four levels, each with its own mark:
    section (accent heading + rule) > job (large name, date, top rule) > work item (accent bar) > bullet. */
-.resume-summary { margin:3.5mm 0 0; padding-left:1.1em; }
+.resume-summary { margin:3.5mm 0 0; }
 .resume-summary li + li { margin-top:.6mm; }
 .resume section { margin-top:5.5mm; }
 .resume h2 { font-size:12pt; font-weight:800; letter-spacing:.02em; color:var(--accent); padding-bottom:1.2mm; border-bottom:1.5px solid var(--accent); }
@@ -51,6 +51,7 @@
 .resume h4 span { font-weight:400; color:var(--muted); font-size:8.2pt; margin-left:1.5mm; }
 .resume ul { margin:.8mm 0 0; padding-left:1.15em; }
 .resume .job > ul { margin-top:1.4mm; }
+.resume .resume-summary,.resume .job > ul { padding-left:1.4em; } /* less than this clips the bullet at the PDF page edge */
 .resume li { break-inside:avoid; }
 .resume li + li { margin-top:.4mm; }
 .resume li::marker { color:#9aa39c; }
