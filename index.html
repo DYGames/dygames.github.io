@@ -61,14 +61,15 @@
 <li>오픈소스 Unleash Android SDK를 포크해 내재화하면서 초기화 전 요청 처리와 재시도 로직을 고치고, Data·Domain 모듈을 가진 레이어드 아키텍처로 전면 리팩터링했습니다. 기존 SDK가 저장한 데이터는 자동으로 마이그레이션하고, 특정 사용자에게 플래그 값을 강제로 지정하는 기능을 추가했습니다.</li>
 <li>설정 화면 개편의 TechSpec을 써서 팀 리뷰를 받고 두 단계로 나눠 모두 출시했습니다. Material 3 기반 디자인 시스템으로 10개가 넘는 하위 메뉴와 Radio 컴포넌트를 Jetpack Compose로 만들었고, 배포 비율을 단계적으로 올려 전체 롤아웃했습니다. 설정 항목 정의는 Kotlin DSL로 바꿨습니다.</li>
 <li>일본 서비스 홈 화면의 버튼을 옮기는 작업에서, 2개 모듈에 중복돼 있던 로직을 공통으로 추출해 다른 화면에서도 다시 쓸 수 있게 했습니다.</li>
-<li>잘 읽히지 않는 QR 코드를 온디바이스 AI로 읽게 하는 프로젝트에서 CNN·SR 모델을 조합한 AI 파이프라인을 설계하고, JNI 구간의 경합과 메모리 누수를 해소했습니다.</li>
+<li>잘 읽히지 않는 QR 코드를 온디바이스 AI로 읽게 하는 프로젝트에서 CNN·SR 모델을 조합한 AI 파이프라인을 설계하고, JNI 구간의 경합과 메모리 누수를 해소했습니다. 전체 사용자에게 출시했습니다.</li>
 </ul><p class="stack">Kotlin · Coroutines·Flow · Jetpack Compose · Hilt · Retrofit · Multi-Module · JNI · A/B Test</p><a class="experience-link" href="portfolio.html#project-karrot-sdk">프로젝트 상세</a></article>
 <article><p class="meta">2024.06 — 2025.12</p><h3>ZETIC.ai <span>Software Engineer · 정규직</span></h3><ul class="experience-list">
 <li><strong>C++ 추론 라이브러리를 JNI·Swift 인터페이스로 감싸 Android·iOS SDK로 만들었습니다.</strong> ONNX Runtime, Qualcomm QNN, TFLite, Apple Core ML, llama.cpp 등 여러 런타임을 Gradle·CMake로 빌드해 연결했고, 넘겨받은 초기 구조를 유지보수하며 계층과 책임을 나눠 확장했습니다. GC와 네이티브 메모리의 관리 차이를 고려해 JNI·Swift 래퍼에서 객체 생성·해제를 관리하고 메모리 누수를 방지했습니다.</li>
 <li>모델 파일은 Play Asset Delivery로, 런타임은 Play Feature Delivery로 나눠 기기의 SoC에 맞는 라이브러리만 받도록 서빙했습니다. SDK를 쓰는 앱이 이 구성을 직접 하지 않도록 자동으로 설정하는 Gradle Plugin을 만들었고, GitHub Actions로 빌드와 테스트를 자동화했습니다.</li>
 <li><strong>기기 한 대에서 adb로 수동 측정하던 추론 성능 벤치마크를 AWS Device Farm의 Android·iOS 기기 약 100대로 자동화했습니다.</strong> 추론 시간과 SNR을 기기·런타임·칩 종류별 보고서로 만들어, 기기마다 쓸 런타임을 고르는 근거로 썼습니다.</li>
 <li>YOLOv8 실시간 카메라 객체 탐지 데모에서 카메라 프레임이 JVM 힙에서 네이티브 힙으로 복사되고 여러 라이브러리를 거치며 메모리가 낭비되는 문제를 찾았습니다. Direct ByteBuffer로 한 번 할당한 버퍼를 추론부터 시각화까지 함께 쓰게 하고 네이티브 메모리 풀을 구현해, 프레임마다 생기던 중복 할당과 복사를 없앴습니다.</li>
-<li>YOLOv8·YAMNet·Face Detection·Whisper·LLaMA의 전후처리(Tokenizer, Mel-spectrogram, NMS)와 카메라·오디오 입력을 구현한 데모 앱을 Play Store·App Store에 배포했습니다.</li>
+<li>llama.cpp로 Gemma, Qwen, EXAONE, Llama 등 여러 언어 모델을 추론했습니다.</li>
+<li>YOLOv8·YAMNet·Face Detection·Whisper 등의 전후처리(Tokenizer, Mel-spectrogram, NMS)와 카메라·오디오 입력을 구현한 데모 앱을 Play Store·App Store에 배포했습니다.</li>
 </ul><p class="stack">Kotlin · Java · C++ · JNI · CMake · Gradle Plugin · Swift · Camera2 · Python · GitHub Actions</p><a class="experience-link" href="portfolio.html#project-zetic-mlange">프로젝트 상세</a></article>
 <article><p class="meta">2020.01 — 2021.08</p><h3>육군본부 <span>SW 개발병</span></h3><ul class="experience-list">
 <li>문서도 인수자도 없는 레거시 업무 프로그램 2건(장군인사관리체계, 장군디지털심사체계)을 Visual Basic에서 C# WinForms로 재개발했습니다. 기존 화면과 업무 로직, Oracle DB·Excel 연동을 그대로 유지했고, 유관 부서와 함께 테스트한 뒤 실제 체계에 적용했습니다.</li>
