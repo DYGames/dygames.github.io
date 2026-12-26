@@ -16,6 +16,19 @@
     .small{font-size:13px;color:#9fb0d6}
     .alert{color:#ffd4a3}
     input.copy{width:100%;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,.06);background:transparent;color:inherit}
+    /* Phones: stack each table row, with the column name above its value */
+    @media (max-width:640px){
+      table,tbody,tr,td{display:block}
+      thead{display:none}
+      tr{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+      td{padding:4px 0;border-bottom:0}
+      td::before{display:block;font-size:12px;font-weight:700;color:#9fb0d6}
+      td:nth-child(1)::before{content:"purpose"}
+      td:nth-child(2)::before{content:"target URL"}
+      td:nth-child(3)::before{content:"QR / 링크 복사"}
+      a.link,code,.alert{overflow-wrap:anywhere}
+      input.copy{box-sizing:border-box}
+    }
   </style>
 </head>
 <body>

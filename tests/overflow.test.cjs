@@ -12,7 +12,7 @@ const chrome = [process.env.CHROME_PATH, '/Applications/Google Chrome.app/Conten
 const root = path.resolve(__dirname, '..');
 const widths = [320, 360, 390, 768, 1280];
 const article = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8').match(/article\.html\?[^<]+/)[0].replaceAll('&amp;', '&');
-const pages = ['index.html', 'about.html', 'resume.html', 'portfolio.html', 'articles.html', article, 'print.html', 'print-compact.html', 'print-portfolio.html'];
+const pages = ['index.html', 'about.html', 'resume.html', 'portfolio.html', 'articles.html', article, 'print.html', 'print-compact.html', 'print-portfolio.html', '404.html'];
 const types = {'.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml'};
 
 // Runs in the browser: each page gets one iframe per width, measured after it settles.
