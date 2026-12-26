@@ -12,7 +12,7 @@ const chrome = [process.env.CHROME_PATH, '/Applications/Google Chrome.app/Conten
 const root = path.resolve(__dirname, '..');
 const widths = [320, 360, 390, 768, 1280];
 const article = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8').match(/article\.html\?[^<]+/)[0].replaceAll('&amp;', '&');
-const pages = ['index.html', 'about.html', 'resume.html', 'portfolio.html', 'articles.html', article, 'print.html', 'print-compact.html', 'print-portfolio.html', '404.html'];
+const pages = ['index.html', 'about.html', 'resume.html', 'portfolio.html', 'articles.html', article, 'print.html', 'print-compact.html', 'print-portfolio.html', '404.html', 'a/b/c'];
 const types = {'.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml'};
 
 // Runs in the browser: each page gets one iframe per width, measured after it settles.
@@ -48,8 +48,11 @@ function open(url, profile) {
             response.setHeader('Content-Type', types['.html']);
             return response.end(`<!doctype html><body><script>(${measure})(${JSON.stringify(url.searchParams.get('page'))}, ${JSON.stringify(widths)})</script>`);
         }
-        const file = path.join(root, decodeURIComponent(url.pathname));
-        if (!file.startsWith(root + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) return response.writeHead(404).end();
+        let file = path.join(root, decodeURIComponent(url.pathname));
+        if (!file.startsWith(root + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
+            response.statusCode = 404;
+            file = path.join(root, '404.html'); // As GitHub Pages does
+        }
         response.setHeader('Content-Type', types[path.extname(file)] || 'application/octet-stream');
         fs.createReadStream(file).pipe(response);
     });

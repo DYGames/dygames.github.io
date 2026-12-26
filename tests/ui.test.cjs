@@ -119,10 +119,31 @@ async function check() {
             if (!/^(https?:|mailto:)/.test(link)) assert.ok(fs.existsSync(link), `${file}: ${link}`);
         }
     }
+    // The 404 page must work at any depth, never print the address, and only follow its own list.
+    const missing = fs.readFileSync('404.html', 'utf8');
+    assert.match(missing, /<meta name="robots" content="noindex">/);
+    assert.match(missing, /<h1>페이지를 찾을 수 없습니다<\/h1>/);
+    assert.doesNotMatch(missing, /innerHTML|insertAdjacentHTML|document\.write/);
+    for (const [, link] of missing.matchAll(/(?:href|src)="([^"]+)"/g)) {
+        if (/^(https?:|mailto:|#)/.test(link)) continue;
+        assert.ok(link.startsWith('/') && fs.existsSync(link === '/' ? 'index.html' : link.slice(1)), `404.html: ${link}`);
+    }
+    const redirect = address => {
+        const {pathname, search, hash} = new URL(address, 'https://dygames.github.io');
+        let target = null;
+        vm.runInNewContext(missing.match(/<script>([\s\S]*?)<\/script>/)[1], {URLSearchParams, location: {pathname, search, hash, replace(url) { target = url; }}});
+        return target;
+    };
+    for (const address of ['/demo1', '/demo1/', '/404.html?p=demo1', '/404.html#demo1']) {
+        assert.equal(redirect(address), 'https://www.youtube.com/playlist?list=PLHOl1WceEIaw_uCZWj1C5pv2uyeuRA0At', address);
+    }
+    for (const address of ['/404.html', '/a/b/c', '/default', '/%E0%A4%A', '/404.html?p=%E0%A4%A#%E0%A4%A', '/__proto__', '/404.html?p=__proto__#constructor', '/404.html?p=https://example.com', '/%3Cimg%20src=x%20onerror=alert(1)%3E']) {
+        assert.equal(redirect(address), null, address);
+    }
     context.fetch = async () => { throw new Error('offline'); };
     vm.runInContext(fs.readFileSync('js/articles.js', 'utf8'), vm.createContext({...context}));
     await new Promise(setImmediate);
     assert.match(elements['#article-status'].textContent, /불러오지 못했습니다/);
-    console.log('Passed: navigation, content links, categories, search, empty/error states, and legacy article URLs.');
+    console.log('Passed: navigation, content links, categories, search, empty/error states, the 404 page and its redirects, and legacy article URLs.');
 }
 check().catch(error => { console.error(error); process.exitCode = 1; });
